@@ -1,0 +1,410 @@
+created_at,model,author,downloads,likes,tags
+2026-11-30T03:21:58Z,subhashbylaiah/scoresheet-tower,subhashbylaiah,0,0,pytorch; chess; scoresheet; transformer; license:mit; region:us
+2026-11-30T03:22:02Z,DRM10/gsm8ksft-llama3.2-1B-lora,DRM10,0,0,transformers; safetensors; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T03:22:05Z,Benfmt/tw-lumi15c,Benfmt,0,0,onnx; qwen2; region:us
+2026-11-30T03:22:09Z,subhashbylaiah/scoresheet-hybrid-maia3,subhashbylaiah,0,0,pytorch; chess; scoresheet; maia; base_model:UofTCSSLab/Maia3-23M; base_model:finetune:UofTCSSLab/Maia3-23M; license:agpl-3.0; region:us
+2026-11-30T03:22:27Z,destinykb/gsm8ksft-llama3.2-1B-lora,destinykb,0,0,transformers; safetensors; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T03:22:35Z,pycriador/docx-to-pdf-service,pycriador,0,1,region:us
+2026-11-30T03:23:13Z,Nanami231/nlan-26,Nanami231,0,0,region:us
+2026-11-30T03:23:22Z,TainSaim/Qwen3.5-9B-Uncensored-Q3_K_M-GGUF,TainSaim,0,0,transformers; gguf; llama-cpp; gguf-my-repo; image-text-to-text; base_model:Felldude/Qwen3.5-9B-Uncensored; base_model:quantized:Felldude/Qwen3.5-9B-Uncensored; license:apache-2.0; endpoints_compatib…
+2026-11-30T03:23:39Z,abajpai/taxi-v4,abajpai,0,0,Taxi-v4; q-learning; reinforcement-learning; custom-implementation; model-index; region:us
+2026-11-30T03:24:40Z,opencsg/Agentic-27B-V2-GGUF,opencsg,0,0,gguf; agent; agentic; tool-use; function-calling; quantized; opencsg; image-text-to-text; zh; en; base_model:opencsg/Agentic-27B-V2; base_model:quantized:opencsg/Agentic-27B-V2; license:other; endpoi…
+2026-11-30T03:24:48Z,xufengzhan/evomedwm_s3_3ep,xufengzhan,0,0,safetensors; license:apache-2.0; region:us
+2026-11-30T03:25:04Z,SOTAagi2030/MyAwesomeModel-TestRepo,SOTAagi2030,0,0,transformers; pytorch; bert; feature-extraction; license:mit; endpoints_compatible; region:us
+2026-11-30T03:25:22Z,wayne-SFT/Llama-3.2-3B-Instruct-SFT-ScienceWorld,wayne-SFT,0,0,transformers; safetensors; llama; text-generation; agent; sft; behavior-cloning; scienceworld; conversational; base_model:meta-llama/Llama-3.2-3B-Instruct; base_model:finetune:meta-llama/Llama-3.2-3B…
+2026-11-30T03:26:06Z,resoLve111/hyvla_robotwin_umi_rand100_seed0,resoLve111,0,0,region:us
+2026-11-30T03:26:44Z,ElMusk/fun01b,ElMusk,0,0,region:us
+2026-11-30T03:26:44Z,ElMusk/fun09b,ElMusk,0,0,region:us
+2026-11-30T03:26:44Z,ElMusk/fun08b,ElMusk,0,0,region:us
+2026-11-30T03:26:56Z,brother-winter/bro07,brother-winter,0,0,region:us
+2026-11-30T03:26:57Z,clear-blue-sky/cto08b,clear-blue-sky,0,0,region:us
+2026-11-30T03:26:58Z,brother-winter/bro09,brother-winter,0,0,region:us
+2026-11-30T03:27:06Z,xianacarrera/gsm8ksft-llama3.2-1B-lora,xianacarrera,0,0,transformers; safetensors; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T03:27:12Z,mama-chen/mum09b,mama-chen,0,0,region:us
+2026-11-30T03:27:13Z,AltEinstein/bmb10,AltEinstein,0,0,region:us
+2026-11-30T03:27:14Z,JokerJokerJoker/cat06b,JokerJokerJoker,0,0,region:us
+2026-11-30T03:27:28Z,AltEinstein/bmb03,AltEinstein,0,0,region:us
+2026-11-30T03:27:28Z,brother-winter/bro10,brother-winter,0,0,region:us
+2026-11-30T03:27:28Z,mama-to/mot01b,mama-to,0,0,region:us
+2026-11-30T03:27:29Z,brother-winter/bro05b,brother-winter,0,0,region:us
+2026-11-30T03:27:30Z,AltEinstein/bmb04,AltEinstein,0,0,region:us
+2026-11-30T03:27:44Z,AltEinstein/bmb02,AltEinstein,0,0,region:us
+2026-11-30T03:27:45Z,racer102/hal08b,racer102,0,0,region:us
+2026-11-30T03:27:46Z,AltEinstein/bmb05b,AltEinstein,0,0,region:us
+2026-11-30T03:27:58Z,JokerJokerJoker/cat07,JokerJokerJoker,0,0,region:us
+2026-11-30T03:28:00Z,mama-to/mot03b,mama-to,0,0,region:us
+2026-11-30T03:28:01Z,JokerJokerJoker/cat08b,JokerJokerJoker,0,0,region:us
+2026-11-30T03:28:02Z,mama-chen/mum10b,mama-chen,0,0,region:us
+2026-11-30T03:28:14Z,mama-chen/mum07,mama-chen,0,0,region:us
+2026-11-30T03:28:15Z,JokerJokerJoker/cat02b,JokerJokerJoker,0,0,region:us
+2026-11-30T03:28:16Z,mama-to/mot04b,mama-to,0,0,region:us
+2026-11-30T03:28:16Z,AltEinstein/bmb07,AltEinstein,0,0,region:us
+2026-11-30T03:28:28Z,AltEinstein/bmb06,AltEinstein,0,0,region:us
+2026-11-30T03:28:44Z,proxiesspears2c/MyAwesomeModel-Selected-Weights,proxiesspears2c,0,0,transformers; pytorch; bert; feature-extraction; license:mit; endpoints_compatible; region:us
+2026-11-30T03:29:01Z,karmaxteq/MyAwesomeModel-TestRepo,karmaxteq,0,0,transformers; pytorch; bert; feature-extraction; license:mit; endpoints_compatible; region:us
+2026-11-30T03:29:18Z,resoLve111/pi05_rand50_seed0,resoLve111,0,0,safetensors; region:us
+2026-11-30T03:29:50Z,stefanocarrera/kic_M_Qwen3-8B_cpp_t0.5_g5_2,stefanocarrera,0,1,transformers; safetensors; qwen3; text-generation; text-generation-inference; unsloth; en; base_model:stefanocarrera/kic_M_Qwen3-8B_cpp_t0.5_g4_2; base_model:finetune:stefanocarrera/kic_M_Qwen3-8B_cp…
+2026-11-30T03:30:16Z,lawrencemei1/gsm8krl-llama3.2-1B-lora,lawrencemei1,0,0,transformers; safetensors; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T03:31:32Z,gideongeorge/tangale-to-english-translations,gideongeorge,0,0,transformers; safetensors; m2m_100; text2text-generation; nllb; lora; low-resource; tangale-west; translation; en; tan; base_model:facebook/nllb-200-distilled-600M; base_model:adapter:facebook/nllb-2…
+2026-11-30T03:32:40Z,gideongeorge/english-to-tangale-translations,gideongeorge,0,1,transformers; safetensors; m2m_100; text2text-generation; nllb; lora; low-resource; tangale-west; translation; en; tan; base_model:facebook/nllb-200-distilled-600M; base_model:adapter:facebook/nllb-2…
+2026-11-30T03:33:41Z,resoLve111/pi05_rand100_seed0,resoLve111,0,0,safetensors; region:us
+2026-11-30T03:33:52Z,zsample1/Nemotron-Labs-Image-30B-A3B-NVFP4,zsample1,0,0,vllm; safetensors; nemotron_h; nvidia; nemotron; image-generation; nvfp4; compressed-tensors; dgx-spark; nvidia-license; text-to-image; custom_code; base_model:nvidia/Nemotron-Labs-Image-30B-A3B; bas…
+2026-11-30T03:34:02Z,litert-community/voice-isolator,litert-community,0,0,litert; tflite; android; cpu; speech-enhancement; noise-suppression; voice-isolation; 48khz; audio-to-audio; base_model:inworld/voice-isolator; base_model:quantized:inworld/voice-isolator; license:ap…
+2026-11-30T03:34:29Z,anamcorsi/lakeshore-ticket-sorter,anamcorsi,0,0,safetensors; distilbert; text-classification; en; base_model:distilbert/distilbert-base-uncased; base_model:finetune:distilbert/distilbert-base-uncased; license:mit; region:us
+2026-11-30T03:34:37Z,jk5153/gsm8ksft-llama3.2-1B-lora,jk5153,0,0,transformers; safetensors; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T03:34:45Z,ToolathlonBot/MyAwesomeModel-TestRepo,ToolathlonBot,0,0,transformers; pytorch; bert; feature-extraction; license:mit; endpoints_compatible; region:us
+2026-11-30T03:35:07Z,LKRamen/gsm8ksft-llama3.2-1B-lora,LKRamen,0,0,transformers; safetensors; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T03:35:16Z,Shantanu17/gsm8krl-llama3.2-1B-lora,Shantanu17,0,0,transformers; safetensors; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T03:35:36Z,zlm898/Era0-5B-Pt-HistView,zlm898,0,0,transformers; safetensors; era0; license:cc-by-nc-sa-4.0; endpoints_compatible; region:us
+2026-11-30T03:36:09Z,abhishekkaith/wav2vec2-large-robust-24-ft-age-gender,abhishekkaith,0,0,safetensors; wav2vec2; speech; audio; audio-classification; age-recognition; gender-recognition; dataset:agender; dataset:mozillacommonvoice; dataset:timit; dataset:voxceleb2; arxiv:2306.16962; base_…
+2026-11-30T03:37:55Z,resoLve111/fasterwam_rand50_random_seed0,resoLve111,0,0,region:us
+2026-11-30T03:38:03Z,gmaan/vakyansh-hindi-disfluency,gmaan,0,0,transformers; safetensors; wav2vec2; automatic-speech-recognition; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T03:38:05Z,sleeepeer/ck-ca10c471,sleeepeer,0,0,safetensors; qwen3; region:us
+2026-11-30T03:38:09Z,opencsg/Agentic-27B-V2-W4A16-G32,opencsg,0,0,safetensors; qwen3_5; agent; agentic; tool-use; function-calling; quantized; opencsg; image-text-to-text; conversational; zh; en; base_model:opencsg/Agentic-27B-V2; base_model:quantized:opencsg/Agent…
+2026-11-30T03:38:11Z,abdulazizumaraliyev/buzzasr-uzbek-full,abdulazizumaraliyev,0,0,region:us
+2026-11-30T03:38:12Z,quacklater/ModernBookNLP-CoreML,quacklater,0,0,coreml; quotation-attribution; speaker-attribution; literature; base_model:answerdotai/ModernBERT-large; base_model:quantized:answerdotai/ModernBERT-large; license:mit; region:us
+2026-11-30T03:38:17Z,cryzhed/Llama-3.1-Instruct,cryzhed,0,0,license:llama3.1; region:us
+2026-11-30T03:39:13Z,sleeepeer/ck-433c3c87,sleeepeer,0,0,safetensors; qwen3; region:us
+2026-11-30T03:39:14Z,thriftservers48/MyAwesomeModel-TestRepo,thriftservers48,0,0,transformers; pytorch; bert; feature-extraction; license:mit; endpoints_compatible; region:us
+2026-11-30T03:39:32Z,sleeepeer/ck-bf6b0902,sleeepeer,0,0,safetensors; qwen3; region:us
+2026-11-30T03:40:01Z,RunningHubAI/rh-lora04-lora,RunningHubAI,0,0,region:us
+2026-11-30T03:40:07Z,sleeepeer/ck-42e589fe,sleeepeer,0,0,safetensors; qwen3; region:us
+2026-11-30T03:40:39Z,sleeepeer/ck-ede2df18,sleeepeer,0,0,safetensors; qwen3; region:us
+2026-11-30T03:40:59Z,harshkumar3510/gsm8ksft-llama3.2-1B-lora,harshkumar3510,0,0,transformers; safetensors; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T03:41:12Z,rt144/gsm8krl-llama3.2-1B-lora,rt144,0,0,transformers; safetensors; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T03:41:14Z,sleeepeer/ck-7421a967,sleeepeer,0,0,safetensors; qwen3; region:us
+2026-11-30T03:41:26Z,AlexHung29629/barbet-1b-dare-ties,AlexHung29629,0,0,transformers; safetensors; barbet; text-generation; model-merge; dare; ties; reinforcement-learning; tool-use; agent; long-context; custom_code; zh; en; license:other; region:us
+2026-11-30T03:41:40Z,resoLve111/fasterwam_rand100_random_seed0,resoLve111,0,0,region:us
+2026-11-30T03:42:24Z,materialyze/TensorNet-PES-MatPES-PBE-2025.3,materialyze,0,0,matgl; materials-science; graph-neural-network; machine-learning-interatomic-potential; foundation-potential; mlip; region:us
+2026-11-30T03:42:31Z,materialyze/TensorNet-PES-MatPES-r2SCAN-2025.3,materialyze,0,0,matgl; materials-science; graph-neural-network; machine-learning-interatomic-potential; foundation-potential; mlip; region:us
+2026-11-30T03:43:33Z,ignoreandfly/gsm8ksft-llama3.2-1B-lora,ignoreandfly,0,0,transformers; safetensors; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T03:44:23Z,Ethonwts/Qwen3.5-9B-QLoRA-SFT,Ethonwts,0,0,transformers; safetensors; generated_from_trainer; trl; trackio:https://Ethonwts-Qwen3.5-9B-QLoRA-SFT.hf.space?project=huggingface&runs=Ethonwts-1796010290&sidebar=collapsed; sft; endpoints_compatibl…
+2026-11-30T03:44:47Z,sumedhakethini/pi0-vaseline-fast,sumedhakethini,0,0,lerobot; safetensors; robotics; pi0; dataset:sumedhakethini/so101-vaseline-pi0; base_model:lerobot/pi0_base; base_model:finetune:lerobot/pi0_base; license:gemma; region:us
+2026-11-30T03:45:02Z,auditdpo/qwen3-1.7b-rand50_dpo-seed42,auditdpo,0,0,safetensors; qwen3; region:us
+2026-11-30T03:45:18Z,tuduong/lfm230m-head16-ultra96,tuduong,0,0,gguf; endpoints_compatible; region:us; conversational
+2026-11-30T03:46:01Z,byjameson/atom-zero-150m,byjameson,0,0,atomzero; text-generation; local-ai; rag; small-language-model; en; license:apache-2.0; region:us
+2026-11-30T03:46:30Z,ExtendedResearch/Padalop,ExtendedResearch,0,0,license:mit; region:us
+2026-11-30T03:47:11Z,asher577/inert_dcp_d3072_L2_t1000000000_s1_mlpsigned_strong10inert0.3_g8,asher577,0,0,region:us
+2026-11-30T03:47:30Z,RandomArx/populist_mbert-uncased_czech_s43,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:47:38Z,RandomArx/populist_mbert-cased_czech_s43,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:47:56Z,frenchchips/co82k,frenchchips,0,0,region:us
+2026-11-30T03:47:56Z,creativedev1234/co232k,creativedev1234,0,0,region:us
+2026-11-30T03:47:58Z,rhine-river/co36k,rhine-river,0,0,region:us
+2026-11-30T03:47:59Z,RandomArx/populist_mbert-uncased_spanish_s45,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:47:59Z,poorclaude/co43k,poorclaude,0,0,region:us
+2026-11-30T03:48:01Z,RandomArx/populist_mbert-uncased_czech_s44,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:48:03Z,rhine-river/co193k,rhine-river,0,0,region:us
+2026-11-30T03:48:03Z,creativedev1234/co169k,creativedev1234,0,0,region:us
+2026-11-30T03:48:04Z,RandomArx/populist_mbert-cased_czech_s44,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:48:05Z,BreadWallNut/co14k,BreadWallNut,0,0,region:us
+2026-11-30T03:48:05Z,creativedev1234/co94k,creativedev1234,0,0,region:us
+2026-11-30T03:48:06Z,poorclaude/co17k,poorclaude,0,0,region:us
+2026-11-30T03:48:09Z,lightseek0123/co56k,lightseek0123,0,0,region:us
+2026-11-30T03:48:10Z,yifei-liu/LoopVGGT,yifei-liu,0,0,transformers; loop_vggt; feature-extraction; 3d-reconstruction; camera-pose; depth-estimation; multi-view-geometry; vggt; training-free; computer-vision; custom_code; base_model:facebook/VGGT-1B; bas…
+2026-11-30T03:48:10Z,creativedev1234/co88k,creativedev1234,0,0,region:us
+2026-11-30T03:48:10Z,check123432/co30k,check123432,0,0,region:us
+2026-11-30T03:48:12Z,frenchchips/co225k,frenchchips,0,0,region:us
+2026-11-30T03:48:16Z,frenchchips/co115k,frenchchips,0,0,region:us
+2026-11-30T03:48:17Z,aviv887/co224k,aviv887,0,0,region:us
+2026-11-30T03:48:18Z,creativedev1234/co213k,creativedev1234,0,0,region:us
+2026-11-30T03:48:18Z,Maksdev325/co53k,Maksdev325,0,0,region:us
+2026-11-30T03:48:19Z,lightseek0123/co76k,lightseek0123,0,0,region:us
+2026-11-30T03:48:19Z,creativedev1234/co106k,creativedev1234,0,0,region:us
+2026-11-30T03:48:24Z,frenchchips/co124k,frenchchips,0,0,region:us
+2026-11-30T03:48:25Z,creativedev1234/co233k,creativedev1234,0,0,region:us
+2026-11-30T03:48:26Z,rhine-river/co162k,rhine-river,0,0,region:us
+2026-11-30T03:48:26Z,poorclaude/co172k,poorclaude,0,0,region:us
+2026-11-30T03:48:26Z,RandomArx/populist_mbert-uncased_spanish_s43,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:48:27Z,rhine-river/co185k,rhine-river,0,0,region:us
+2026-11-30T03:48:27Z,check123432/co39k,check123432,0,0,region:us
+2026-11-30T03:48:29Z,RandomArx/populist_mbert-uncased_czech_s42,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:48:30Z,rhine-river/co61k,rhine-river,0,0,region:us
+2026-11-30T03:48:34Z,aviv887/co78k,aviv887,0,0,region:us
+2026-11-30T03:48:34Z,stefanocarrera/kic_M_Qwen3-8B_cpp_t0.5_g6_2,stefanocarrera,0,0,transformers; safetensors; qwen3; text-generation; text-generation-inference; unsloth; en; base_model:stefanocarrera/kic_M_Qwen3-8B_cpp_t0.5_g5_2; base_model:finetune:stefanocarrera/kic_M_Qwen3-8B_cp…
+2026-11-30T03:48:34Z,lightseek0123/co49k,lightseek0123,0,0,region:us
+2026-11-30T03:48:35Z,Maksdev325/co55k,Maksdev325,0,0,region:us
+2026-11-30T03:48:36Z,frenchchips/co58k,frenchchips,0,0,region:us
+2026-11-30T03:48:36Z,check123432/co25k,check123432,0,0,region:us
+2026-11-30T03:48:38Z,frenchchips/co70k,frenchchips,0,0,region:us
+2026-11-30T03:48:38Z,RandomArx/populist_mbert-uncased_finnish_s45,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:48:38Z,RandomArx/populist_mbert-cased_czech_s46,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:48:42Z,BreadWallNut/co127k,BreadWallNut,0,0,region:us
+2026-11-30T03:48:43Z,Maksdev325/co26k,Maksdev325,0,0,region:us
+2026-11-30T03:48:43Z,rhine-river/co44k,rhine-river,0,0,region:us
+2026-11-30T03:48:43Z,lightseek0123/co68k,lightseek0123,0,0,region:us
+2026-11-30T03:48:45Z,check123432/co208k,check123432,0,0,region:us
+2026-11-30T03:48:46Z,BreadWallNut/co20k,BreadWallNut,0,0,region:us
+2026-11-30T03:48:49Z,poorclaude/co8k,poorclaude,0,0,region:us
+2026-11-30T03:48:49Z,RandomArx/populist_mbert-uncased_spanish_s44,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:48:50Z,aviv887/co73k,aviv887,0,0,region:us
+2026-11-30T03:48:50Z,kikiwise/kv-translators,kikiwise,0,0,region:us
+2026-11-30T03:48:51Z,Maksdev325/co134k,Maksdev325,0,0,region:us
+2026-11-30T03:48:51Z,check123432/co66k,check123432,0,0,region:us
+2026-11-30T03:48:52Z,lightseek0123/co11k,lightseek0123,0,0,region:us
+2026-11-30T03:48:53Z,aviv887/co34k,aviv887,0,0,region:us
+2026-11-30T03:48:55Z,rhine-river/co187k,rhine-river,0,0,region:us
+2026-11-30T03:48:56Z,frenchchips/co182k,frenchchips,0,0,region:us
+2026-11-30T03:48:58Z,RandomArx/populist_mbert-uncased_czech_s45,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:48:59Z,poorclaude/co109k,poorclaude,0,0,region:us
+2026-11-30T03:49:00Z,rhine-river/co237k,rhine-river,0,0,region:us
+2026-11-30T03:49:00Z,frenchchips/co165k,frenchchips,0,0,region:us
+2026-11-30T03:49:01Z,creativedev1234/co235k,creativedev1234,0,0,region:us
+2026-11-30T03:49:01Z,rhine-river/co118k,rhine-river,0,0,region:us
+2026-11-30T03:49:02Z,RandomArx/populist_mbert-cased_czech_s42,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:49:03Z,creativedev1234/co123k,creativedev1234,0,0,region:us
+2026-11-30T03:49:03Z,RandomArx/populist_mbert-uncased_danish_s43,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:49:08Z,BreadWallNut/co89k,BreadWallNut,0,0,region:us
+2026-11-30T03:49:08Z,frenchchips/co24k,frenchchips,0,0,region:us
+2026-11-30T03:49:08Z,creativedev1234/co87k,creativedev1234,0,0,region:us
+2026-11-30T03:49:09Z,lightseek0123/co33k,lightseek0123,0,0,region:us
+2026-11-30T03:49:09Z,aviv887/co67k,aviv887,0,0,region:us
+2026-11-30T03:49:10Z,RandomArx/populist_mbert-cased_czech_s45,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:49:10Z,rhine-river/co146k,rhine-river,0,0,region:us
+2026-11-30T03:49:13Z,RandomArx/populist_mbert-uncased_finnish_s43,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:49:15Z,RandomArx/populist_mbert-uncased_spanish_s42,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:49:16Z,frenchchips/co12k,frenchchips,0,0,region:us
+2026-11-30T03:49:16Z,poorclaude/co31k,poorclaude,0,0,region:us
+2026-11-30T03:49:16Z,Maksdev325/co57k,Maksdev325,0,0,region:us
+2026-11-30T03:49:21Z,chewyw/MyAwesomeModel-TestRepo,chewyw,0,0,transformers; pytorch; bert; feature-extraction; license:mit; endpoints_compatible; region:us
+2026-11-30T03:49:26Z,mseo3/qwen35-9b-base-nemoterm-sft-s4500,mseo3,0,0,safetensors; qwen3_5; base_model:Qwen/Qwen3.5-9B-Base; base_model:finetune:Qwen/Qwen3.5-9B-Base; license:apache-2.0; region:us
+2026-11-30T03:49:26Z,RandomArx/populist_mbert-uncased_czech_s46,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:49:35Z,RandomArx/populist_mbert-uncased_spanish_s46,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:49:37Z,RandomArx/populist_mbert-uncased_danish_s45,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:49:41Z,RandomArx/populist_mbert-uncased_chinese_s46,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:49:43Z,RandomArx/populist_mbert-uncased_finnish_s42,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:49:56Z,RandomArx/populist_mbert-uncased_chinese_s42,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:50:07Z,RandomArx/populist_mbert-uncased_finnish_s46,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:50:07Z,RandomArx/populist_mbert-uncased_arabic_s44,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:50:09Z,RandomArx/populist_mbert-uncased_danish_s46,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:50:10Z,RandomArx/populist_mbert-uncased_danish_s42,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:50:11Z,RandomArx/populist_mbert-uncased_chinese_s45,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:50:21Z,RandomArx/populist_mbert-uncased_romanian_s42,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:50:26Z,RandomArx/populist_mbert-uncased_italian_s42,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:50:28Z,RandomArx/populist_mbert-uncased_estonian_s43,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:50:31Z,prikiko/gsm8ksft-llama3.2-1B-lora,prikiko,0,0,transformers; safetensors; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T03:50:36Z,RandomArx/populist_mbert-cased_dutch_s43,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:50:39Z,RandomArx/populist_mbert-uncased_finnish_s44,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:50:40Z,RandomArx/populist_mbert-uncased_arabic_s43,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:50:40Z,RandomArx/populist_mbert-uncased_arabic_s45,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:50:42Z,RandomArx/populist_mbert-cased_german_s45,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:50:45Z,RandomArx/populist_mbert-uncased_danish_s44,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:50:48Z,RandomArx/populist_mbert-cased_dutch_s45,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:50:51Z,RandomArx/populist_mbert-uncased_romanian_s43,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:50:56Z,RandomArx/populist_mbert-uncased_estonian_s44,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:51:04Z,RandomArx/populist_mbert-uncased_italian_s45,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:51:08Z,RandomArx/populist_mbert-cased_german_s42,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:51:11Z,RandomArx/populist_mbert-uncased_arabic_s42,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:51:11Z,RandomArx/populist_mbert-uncased_arabic_s46,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:51:24Z,RandomArx/populist_mbert-uncased_french_s45,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:51:25Z,RandomArx/populist_mbert-cased_dutch_s44,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:51:26Z,RandomArx/populist_mbert-uncased_estonian_s45,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:51:33Z,RandomArx/populist_mbert-uncased_italian_s43,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:51:36Z,RandomArx/populist_mbert-uncased_chinese_s44,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:51:40Z,RandomArx/populist_mbert-uncased_italian_s46,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:51:44Z,RandomArx/populist_mbert-uncased_german_s43,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:51:55Z,RandomArx/populist_mbert-uncased_estonian_s42,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:51:56Z,RandomArx/populist_mbert-uncased_french_s43,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:51:57Z,RandomArx/populist_mbert-cased_dutch_s46,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:52:02Z,RandomArx/populist_mbert-uncased_italian_s44,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:52:10Z,RandomArx/populist_mbert-cased_german_s44,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:52:11Z,RandomArx/populist_mbert-cased_dutch_s42,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:52:16Z,RandomArx/populist_mbert-cased_german_s46,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:52:23Z,RandomArx/populist_mbert-uncased_estonian_s46,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:52:24Z,RandomArx/populist_mbert-uncased_french_s44,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:52:27Z,cy2833/gsm8krl-llama3.2-1B-lora,cy2833,0,0,transformers; safetensors; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T03:52:27Z,RandomArx/populist_mbert-uncased_french_s42,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:52:35Z,RandomArx/populist_mbert-cased_romanian_s45,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:52:35Z,RandomArx/populist_mbert-cased_romanian_s44,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:52:36Z,RandomArx/populist_mbert-cased_german_s43,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:52:42Z,RandomArx/populist_mbert-uncased_german_s45,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:52:44Z,RandomArx/populist_mbert-uncased_german_s42,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:52:48Z,RandomArx/populist_mbert-uncased_polish_s42,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:52:49Z,Facially/objectDetection_nwpu-vhr10-fasterrcnn,Facially,0,0,detection; region:us
+2026-11-30T03:52:52Z,RandomArx/populist_mbert-cased_slovak_s42,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:52:54Z,RandomArx/populist_mbert-uncased_french_s46,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:52:59Z,vinli0921/gsm8krl-llama3.2-1B-lora,vinli0921,0,0,transformers; safetensors; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T03:53:02Z,RandomArx/populist_mbert-cased_romanian_s46,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:53:02Z,RandomArx/populist_mbert-cased_romanian_s43,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:53:02Z,RandomArx/populist_mbert-uncased_chinese_s43,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:53:06Z,RandomArx/populist_mbert-cased_arabic_s43,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:53:14Z,RandomArx/populist_mbert-uncased_german_s44,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:53:26Z,RandomArx/populist_mbert-uncased_polish_s46,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:53:29Z,RandomArx/populist_mbert-cased_romanian_s42,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:53:34Z,RandomArx/populist_mbert-cased_arabic_s42,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:53:40Z,RandomArx/populist_mbert-cased_slovak_s43,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:53:47Z,RandomArx/populist_mbert-uncased_german_s46,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:53:52Z,RandomArx/populist_mbert-uncased_polish_s45,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:53:58Z,RandomArx/populist_mbert-uncased_norwegian_s45,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:54:03Z,RandomArx/populist_mbert-cased_arabic_s45,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:54:11Z,RandomArx/populist_mbert-cased_arabic_s46,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:54:16Z,RandomArx/populist_mbert-cased_finnish_s43,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:54:19Z,RandomArx/populist_mbert-uncased_polish_s44,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:54:25Z,RandomArx/populist_mbert-uncased_norwegian_s43,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:54:31Z,RandomArx/populist_mbert-cased_arabic_s44,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:54:34Z,RandomArx/populist_mbert-cased_finnish_s45,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:54:46Z,RandomArx/populist_mbert-cased_greek_s46,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:54:46Z,RandomArx/populist_mbert-cased_greek_s45,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:54:48Z,tonychenxyz/soccer-rl,tonychenxyz,0,0,pytorch; reinforcement-learning; multi-agent; soccer; mujoco; egocentric-vision; self-play; region:us
+2026-11-30T03:54:53Z,RandomArx/populist_mbert-uncased_norwegian_s46,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:55:04Z,RandomArx/populist_mbert-uncased_norwegian_s42,RandomArx,0,0,safetensors; bert; region:us
+2026-11-30T03:55:11Z,RandomArx/populist_mbert-uncased_portuguese_s42,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:55:11Z,RandomArx/populist_mbert-uncased_polish_s43,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:55:19Z,RandomArx/populist_mbert-uncased_greek_s43,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:55:24Z,baker76/deepdreamgen-models,baker76,0,0,onnx; deep-dream; arxiv:1409.1556; license:other; region:us
+2026-11-30T03:55:30Z,RandomArx/populist_mbert-cased_finnish_s46,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:55:33Z,RandomArx/populist_mbert-uncased_norwegian_s44,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:55:40Z,RandomArx/populist_mbert-uncased_greek_s45,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:55:47Z,RandomArx/populist_mbert-cased_chinese_s42,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:55:49Z,RandomArx/populist_mbert-cased_greek_s43,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:55:53Z,RandomArx/populist_mmbert-base_czech_s43,RandomArx,0,0,transformers; safetensors; modernbert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:55:57Z,RandomArx/populist_mbert-uncased_greek_s44,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:56:06Z,RandomArx/populist_mbert-cased_finnish_s44,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:56:16Z,RandomArx/populist_mbert-cased_greek_s42,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:56:20Z,RandomArx/populist_mbert-cased_finnish_s42,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:56:22Z,RandomArx/populist_mbert-cased_chinese_s45,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:56:31Z,RandomArx/populist_mbert-uncased_greek_s42,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:56:37Z,RandomArx/populist_mmbert-base_czech_s44,RandomArx,0,0,transformers; safetensors; modernbert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:56:42Z,RandomArx/populist_mbert-uncased_portuguese_s46,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:56:44Z,RandomArx/populist_mbert-uncased_tagalog_s43,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:56:48Z,RandomArx/populist_mbert-cased_chinese_s44,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:56:58Z,RandomArx/populist_mmbert-base_czech_s46,RandomArx,0,0,transformers; safetensors; modernbert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:56:59Z,DThai/NLP_tokeniser2,DThai,0,0,transformers; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T03:57:08Z,RandomArx/populist_mbert-cased_greek_s44,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:57:12Z,RandomArx/populist_mmbert-base_czech_s45,RandomArx,0,0,transformers; safetensors; modernbert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:57:12Z,RandomArx/populist_mbert-uncased_greek_s46,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:57:14Z,RandomArx/populist_mmbert-base_danish_s46,RandomArx,0,0,transformers; safetensors; modernbert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:57:15Z,RandomArx/populist_mbert-uncased_tagalog_s45,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:57:17Z,RandomArx/populist_mbert-cased_chinese_s46,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:57:33Z,animateoldphotosai/ddcolor-tiny-onnx,animateoldphotosai,0,1,onnx; colorization; image-colorization; ddcolor; onnxruntime-web; webgpu; image-to-image; base_model:piddnad/ddcolor_paper_tiny; base_model:quantized:piddnad/ddcolor_paper_tiny; license:apache-2.0; r…
+2026-11-30T03:57:34Z,RandomArx/populist_mbert-uncased_portuguese_s45,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:57:35Z,RandomArx/populist_mbert-cased_french_s45,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:57:41Z,YangBaigei/gsm8krl-llama3.2-1B-lora,YangBaigei,0,0,transformers; safetensors; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T03:57:42Z,RandomArx/populist_mbert-uncased_tagalog_s44,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:57:44Z,RandomArx/populist_mbert-cased_french_s43,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:57:48Z,CrooningMoon/sdf-gemma-e4b-5b60ac878a1cdf29,CrooningMoon,0,0,region:us
+2026-11-30T03:57:48Z,RandomArx/populist_mbert-cased_chinese_s43,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:57:54Z,alua-zhanuzakova/gsm8krl-llama3.2-1B-lora,alua-zhanuzakova,0,0,transformers; safetensors; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T03:57:59Z,RandomArx/populist_mbert-uncased_portuguese_s44,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:58:05Z,RandomArx/populist_mbert-cased_french_s46,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:58:06Z,RandomArx/populist_mbert-uncased_hindi_s43,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:58:34Z,RandomArx/populist_mbert-cased_portuguese_s45,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T03:59:34Z,Superstar111/pour_videoprior_limits_meascam_nopause_s6k_1cmd_zedaug_3k,Superstar111,0,0,robotics; openpi; pi0.5; vision-language-action; region:us
+2026-11-30T04:00:36Z,DThai/masked_model,DThai,0,0,region:us
+2026-11-30T04:00:48Z,reneeice/z3l-lite-t2,reneeice,0,0,safetensors; license:apache-2.0; region:us
+2026-11-30T04:00:52Z,RandomArx/populist_mbert-uncased_all_s42,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:00:52Z,RandomArx/populist_mmbert-base_czech_s42,RandomArx,0,0,transformers; safetensors; modernbert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:01:00Z,RandomArx/populist_mbert-uncased_tagalog_s46,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:01:00Z,RandomArx/populist_mbert-uncased_tagalog_s42,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:01:00Z,RandomArx/populist_mbert-cased_hindi_s46,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:01:02Z,RandomArx/populist_mbert-uncased_portuguese_s43,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:01:04Z,RandomArx/populist_mmbert-base_danish_s45,RandomArx,0,0,transformers; safetensors; modernbert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:01:07Z,RandomArx/populist_mmbert-base_danish_s43,RandomArx,0,0,transformers; safetensors; modernbert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:01:10Z,RandomArx/populist_mbert-cased_french_s42,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:01:12Z,RandomArx/populist_mbert-uncased_swedish_s42,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:01:24Z,RandomArx/populist_mbert-cased_all_s45,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:01:26Z,RandomArx/populist_mbert-cased_hindi_s43,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:01:27Z,RandomArx/populist_mbert-cased_hungarian_s43,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:01:28Z,tolath/MyAwesomeModel-TestRepo,tolath,0,0,transformers; pytorch; bert; feature-extraction; license:mit; endpoints_compatible; region:us
+2026-11-30T04:01:29Z,RandomArx/populist_mbert-cased_french_s44,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:01:31Z,RandomArx/populist_mbert-uncased_hindi_s44,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:01:32Z,RandomArx/populist_mmbert-base_danish_s44,RandomArx,0,0,transformers; safetensors; modernbert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:01:35Z,RandomArx/populist_mmbert-base_danish_s42,RandomArx,0,0,transformers; safetensors; modernbert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:01:36Z,P2Enjoy/gemma-4-E4B-it-D1A-GGUF,P2Enjoy,0,0,llama.cpp; gguf; gemma4; base_model:JohnP1/d1a-e4b-it; base_model:quantized:JohnP1/d1a-e4b-it; license:apache-2.0; region:us
+2026-11-30T04:01:41Z,RandomArx/populist_mbert-uncased_hindi_s45,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:01:42Z,RandomArx/populist_mbert-cased_portuguese_s44,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:01:45Z,RandomArx/populist_mmbert-base_estonian_s45,RandomArx,0,0,transformers; safetensors; modernbert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:01:46Z,RandomArx/populist_mmbert-base_french_s42,RandomArx,0,0,transformers; safetensors; modernbert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:01:53Z,RandomArx/populist_mbert-uncased_all_s44,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:01:54Z,RandomArx/populist_mbert-cased_hindi_s45,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:02:00Z,RandomArx/populist_mbert-cased_norwegian_s45,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:02:02Z,HXqingxin/smollm2-finetuned-chat-instruct-full,HXqingxin,0,0,safetensors; llama; region:us
+2026-11-30T04:02:04Z,RandomArx/populist_mbert-cased_hungarian_s45,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:02:06Z,RandomArx/populist_mbert-uncased_hindi_s42,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:02:10Z,RandomArx/populist_mbert-cased_portuguese_s42,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:02:14Z,RandomArx/populist_mmbert-base_estonian_s43,RandomArx,0,0,transformers; safetensors; modernbert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:02:15Z,RandomArx/populist_mmbert-base_estonian_s44,RandomArx,0,0,transformers; safetensors; modernbert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:02:16Z,RandomArx/populist_mbert-cased_norwegian_s43,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:02:21Z,RandomArx/populist_mbert-cased_all_s43,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:02:21Z,weathon/vcos-grpo-qwen3.5-9b-lora-v2,weathon,0,0,region:us
+2026-11-30T04:02:21Z,RandomArx/populist_mbert-cased_hindi_s42,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:02:33Z,RandomArx/populist_mbert-cased_norwegian_s46,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:02:35Z,quangduc/fas_casopad,quangduc,0,0,pytorch; face-anti-spoofing; presentation-attack-detection; facepad; caso-pad; mobilenetv3; involution; offline; air-gapped; image-classification; license:other; region:us
+2026-11-30T04:02:36Z,RandomArx/populist_mbert-cased_hungarian_s44,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:02:39Z,RandomArx/populist_mbert-cased_portuguese_s46,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:02:39Z,RandomArx/populist_mbert-cased_estonian_s43,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:02:47Z,RandomArx/populist_mbert-uncased_swedish_s46,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:02:47Z,RandomArx/populist_mbert-uncased_hindi_s46,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:02:53Z,RandomArx/populist_mbert-uncased_all_s43,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:02:56Z,mcp-testing-jonli-nvidia/MyAwesomeModel-TestRepo,mcp-testing-jonli-nvidia,0,0,transformers; pytorch; bert; feature-extraction; license:mit; endpoints_compatible; region:us
+2026-11-30T04:02:57Z,RandomArx/populist_mmbert-base_polish_s45,RandomArx,0,0,transformers; safetensors; modernbert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:02:57Z,hq2221/gsm8krl-llama3.2-1B-lora,hq2221,0,0,transformers; safetensors; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T04:03:04Z,RandomArx/populist_mbert-cased_hungarian_s46,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:03:04Z,RandomArx/populist_mmbert-base_polish_s44,RandomArx,0,0,transformers; safetensors; modernbert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:03:07Z,RandomArx/populist_mbert-cased_portuguese_s43,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:03:10Z,RandomArx/populist_mbert-cased_tagalog_s46,RandomArx,0,0,transformers; safetensors; bert; text-classification; arxiv:1910.09700; text-embeddings-inference; endpoints_compatible; region:us
+2026-11-30T04:03:59Z,dduyueyang/Krea-2-Ganyu-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; genshin-impact; ganyu; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:04:08Z,dduyueyang/Krea-2-Kaedehara-Kazuha-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; genshin-impact; kaedehara-kazuha; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:04:13Z,dduyueyang/Krea-2-Mitya-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; genshin-impact; mitya; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:04:18Z,dduyueyang/Krea-2-Venti-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; genshin-impact; venti; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:04:24Z,dduyueyang/Krea-2-Xiao-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; genshin-impact; xiao; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:04:26Z,claireliu102102/gsm8krl-llama3.2-1B-lora,claireliu102102,0,0,transformers; safetensors; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T04:04:43Z,ibrigidotorres/gsm8krl-llama3.2-1B-lora,ibrigidotorres,0,0,transformers; safetensors; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T04:04:50Z,dduyueyang/Krea-2-Yelan-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; genshin-impact; yelan; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:04:59Z,dduyueyang/Krea-2-Zhongli-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; genshin-impact; zhongli; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:05:06Z,dduyueyang/Krea-2-Arlecchino-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; genshin-impact; arlecchino; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:05:14Z,dduyueyang/Krea-2-Furina-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; genshin-impact; furina; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:05:27Z,dduyueyang/Krea-2-Neuvillette-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; genshin-impact; neuvillette; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:05:32Z,dduyueyang/Krea-2-Vodyanitsa-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; genshin-impact; vodyanitsa; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:05:38Z,dduyueyang/Krea-2-Amiya-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; arknights; amiya; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:05:45Z,dduyueyang/Krea-2-Angelina-Mellow-Wish-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; arknights; angelina-the-mellow-wish; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:05:57Z,dduyueyang/Krea-2-Blaze-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; arknights; blaze; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:06:05Z,mradermacher/orange-27b-GGUF,mradermacher,0,0,gguf; endpoints_compatible; region:us; conversational
+2026-11-30T04:06:17Z,dduyueyang/Krea-2-Kaltsit-Esperanta-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; arknights; kal-tsit-esperanta; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:06:25Z,lhz7891444/MyAwesomeModel-TestRepo,lhz7891444,0,0,transformers; license:mit; endpoints_compatible; region:us
+2026-11-30T04:06:27Z,dduyueyang/Krea-2-Lemuen-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; arknights; lemuen; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:06:27Z,BAAI/Innata-0-WAM-RoboCasa365-OriginalCmd,BAAI,0,0,region:us
+2026-11-30T04:06:37Z,dduyueyang/Krea-2-Lappland-Decadenza-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; arknights; lappland-the-decadenza; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:06:43Z,dduyueyang/Krea-2-Suzuran-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; arknights; suzuran; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:06:50Z,dduyueyang/Krea-2-Reyna-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; valorant; reyna; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:06:55Z,dduyueyang/Krea-2-Hush-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; valorant; hush; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:07:02Z,dduyueyang/Krea-2-Jett-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; valorant; jett; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:07:06Z,asher577/scaling_inert_dcp_d512_L2_t1000000000_s1_mlpsigned_strong5inert0.2,asher577,0,0,region:us
+2026-11-30T04:07:07Z,asher577/scaling_inert_dcp_d512_L2_t1000000000_s0_mlpsigned_strong5inert0.2,asher577,0,0,region:us
+2026-11-30T04:07:08Z,asher577/scaling_inert_dcp_d768_L2_t1000000000_s0_mlpsigned_strong5inert0.2,asher577,0,0,region:us
+2026-11-30T04:07:09Z,dduyueyang/Krea-2-Sakiko-Togawa-v2-LoRA,dduyueyang,0,0,lora; krea-2; text-to-image; comfyui; anime; bang-dream; sakiko-togawa-v2; base_model:krea/Krea-2-Raw; base_model:adapter:krea/Krea-2-Raw; license:other; region:us
+2026-11-30T04:07:13Z,asher577/scaling_inert_dcp_d768_L2_t1000000000_s1_mlpsigned_strong5inert0.2,asher577,0,0,region:us
+2026-11-30T04:07:17Z,stefanocarrera/kic_M_Qwen3-8B_cpp_t0.5_g7_2,stefanocarrera,0,0,transformers; safetensors; qwen3; text-generation; text-generation-inference; unsloth; en; base_model:stefanocarrera/kic_M_Qwen3-8B_cpp_t0.5_g6_2; base_model:finetune:stefanocarrera/kic_M_Qwen3-8B_cp…
+2026-11-30T04:07:26Z,ms7104/gsm8krl-llama3.2-1B-lora,ms7104,0,0,transformers; safetensors; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T04:08:18Z,PangS00oo/EXAONE-KLaVA-2,PangS00oo,0,0,mlx; safetensors; korean; vision-language-model; on-device; tool-use; image-text-to-text; ko; en; base_model:LGAI-EXAONE/EXAONE-4.0-1.2B; base_model:finetune:LGAI-EXAONE/EXAONE-4.0-1.2B; license:othe…
+2026-11-30T04:08:24Z,mradermacher/gemma-3-1b-ghana-mt-GGUF,mradermacher,0,0,transformers; gguf; en; base_model:ghanaopenai/gemma-3-1b-ghana-mt; base_model:quantized:ghanaopenai/gemma-3-1b-ghana-mt; endpoints_compatible; region:us; conversational
+2026-11-30T04:09:22Z,Reza2kn/Bina-0.4-Microscopy-ONNX,Reza2kn,0,0,onnx; bina; ocr; persian; farsi; onnxruntime-web; webgpu; wasm; int8; fp16; image-to-text; fa; base_model:Reza2kn/Bina-0.4-Microscopy; base_model:quantized:Reza2kn/Bina-0.4-Microscopy; license:cc-by-…
+2026-11-30T04:09:27Z,roman220220/LTX-2.5-GGUF,roman220220,0,0,gguf; stable-diffusion.cpp; ltx-video; text-to-video; image-to-video; quantized; base_model:Lightricks/LTX-2.5; base_model:quantized:Lightricks/LTX-2.5; license:other; region:us
+2026-11-30T04:09:37Z,julienwuthrich-anthropic/piily-large,julienwuthrich-anthropic,0,0,onnx; safetensors; modernbert; region:us
+2026-11-30T04:10:17Z,mradermacher/sedweave-1.5b-GGUF,mradermacher,0,0,transformers; gguf; sed; code-generation; text-to-code; qwen; local; execution-verified; en; dataset:asterbraid/sedweave-data; dataset:asterbraid/sedweave-real-data; base_model:asterbraid/sedweave-1.…
+2026-11-30T04:10:29Z,Tempore6sine9anima/Pony_Diffusion_V6_XL,Tempore6sine9anima,0,0,diffusers; text-to-image; stable-diffusion; lora; template:sd-lora; base_model:Bakanayatsu/Pony-Diffusion-V6-XL-for-Anime; base_model:adapter:Bakanayatsu/Pony-Diffusion-V6-XL-for-Anime; license:cdla-…
+2026-11-30T04:10:40Z,QuangDuy/huitbert-embed-tiny-s3v2-enat,QuangDuy,0,0,region:us
+2026-11-30T04:11:14Z,HXqingxin/smollm2-finetuned-chat-instruct-lora-adapters,HXqingxin,0,0,region:us
+2026-11-30T04:12:16Z,Lediciabnd/gsm8ksft-llama3.2-1B-lora,Lediciabnd,0,0,transformers; safetensors; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T04:13:26Z,asher577/scaling_inert_dcp_d1024_L2_t1000000000_s1_mlpsigned_strong5inert0.2,asher577,0,0,region:us
+2026-11-30T04:13:31Z,asher577/scaling_inert_dcp_d1024_L2_t1000000000_s0_mlpsigned_strong5inert0.2,asher577,0,0,region:us
+2026-11-30T04:13:38Z,GeMri98/hvac-qwen-fdd-bench,GeMri98,0,0,hvac; fault-diagnosis; minimind; benchmark; license:apache-2.0; region:us
+2026-11-30T04:13:41Z,farbodtavakkoli/OTel-2.5-Embedding-Checkpoint,farbodtavakkoli,0,0,region:us
+2026-11-30T04:14:02Z,MayurChawla/Qwen2.5-3B-Hinglish-Instruct-4bit,MayurChawla,0,0,region:us
+2026-11-30T04:14:06Z,farbodtavakkoli/OTel-2.5-Reranker-Checkpoint,farbodtavakkoli,0,0,region:us
+2026-11-30T04:14:31Z,farbodtavakkoli/OTel-2.5-Decison-Checkpoint,farbodtavakkoli,0,0,region:us
+2026-11-30T04:14:36Z,bibhashdas/lakeshore-ticket-sorter,bibhashdas,0,0,safetensors; distilbert; text-classification; support-tickets; en; base_model:distilbert/distilbert-base-uncased; base_model:finetune:distilbert/distilbert-base-uncased; license:apache-2.0; region:us
+2026-11-30T04:14:44Z,Reza2kn/Bina-0.4-Microscopy-LiteRT,Reza2kn,0,0,litert; tflite; bina; ocr; persian; farsi; android; on-device; image-to-text; fa; base_model:Reza2kn/Bina-0.4-Microscopy; base_model:quantized:Reza2kn/Bina-0.4-Microscopy; license:cc-by-nc-4.0; regio…
+2026-11-30T04:14:48Z,Reza2kn/Bina-0.4-Microscopy-Rust,Reza2kn,0,0,onnx; bina; ocr; persian; farsi; rust; tract; on-device; image-to-text; fa; base_model:Reza2kn/Bina-0.4-Microscopy; base_model:quantized:Reza2kn/Bina-0.4-Microscopy; license:cc-by-nc-4.0; region:us
+2026-11-30T04:14:55Z,mradermacher/gemma-4-12B-it-heretic-2-GGUF,mradermacher,0,1,gguf; region:us
+2026-11-30T04:15:35Z,Janmesh8/lakeshore-ticket-sorter,Janmesh8,0,0,safetensors; distilbert; text-classification; base_model:distilbert/distilbert-base-uncased; base_model:finetune:distilbert/distilbert-base-uncased; license:apache-2.0; region:us
+2026-11-30T04:15:56Z,mradermacher/Minus-v0.3-GGUF,mradermacher,0,0,transformers; gguf; ad-detection; ad-blocking; rknn; rk3588; npu; edge; decision-model; streaming-tv; en; base_model:TheGarageDev/Minus-v0.3; base_model:quantized:TheGarageDev/Minus-v0.3; license:oth…
+2026-11-30T04:16:20Z,elijahleo/smolvla_put_block_in_box,elijahleo,0,0,lerobot; safetensors; smolvla; robotics; dataset:put_block_in_box; arxiv:2506.01844; base_model:lerobot/smolvla_base; base_model:finetune:lerobot/smolvla_base; license:apache-2.0; region:us
+2026-11-30T04:16:56Z,Ilham69/itr-d7-hdt1-hdt-b08f1bb4-b08f1bb4-ship,Ilham69,0,0,region:us
+2026-11-30T04:17:43Z,1aurent/vit_base_patch16_224.usfmae,1aurent,0,0,timm; safetensors; feature-extraction; ultrasound; self-supervised-learning; masked-autoencoding; arxiv:2510.22990; license:mit; region:us
+2026-11-30T04:18:27Z,mradermacher/Neural-1-Verify-GGUF,mradermacher,0,0,region:us
+2026-11-30T04:18:40Z,bonestew/gsm8krl-llama3.2-1B-lora,bonestew,0,0,transformers; safetensors; arxiv:1910.09700; endpoints_compatible; region:us
+2026-11-30T04:19:11Z,adityalochan25/support-ticket-router-distilbert,adityalochan25,0,0,safetensors; distilbert; text-classification; en; base_model:distilbert/distilbert-base-uncased; base_model:finetune:distilbert/distilbert-base-uncased; license:apache-2.0; region:us
+2026-11-30T04:19:50Z,litert-community/Hy-MT3-1.8B,litert-community,0,0,region:us
+2026-11-30T04:19:54Z,DannielYu/Inkling-2-Mini-Unbund-RCO,DannielYu,0,0,license:apache-2.0; region:us
+2026-11-30T04:21:46Z,CrooningMoon/sdf-gemma-e4b-b3316bd0be302b94,CrooningMoon,0,0,region:us
+2026-11-30T04:21:54Z,liufeqww1154/MyAwesomeModel-TestRepo,liufeqww1154,0,0,transformers; pytorch; bert; feature-extraction; license:mit; endpoints_compatible; region:us
