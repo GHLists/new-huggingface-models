@@ -1,0 +1,168 @@
+created_at,model,author,downloads,likes,tags
+2026-12-14T00:19:42Z,shbv/lfm3-structextract-sft-model,shbv,0,0,transformers; safetensors; lfm3; text-generation; trl; sft; conversational; custom_code; arxiv:1910.09700; endpoints_compatible; region:us
+2026-12-14T00:20:41Z,Uhama/dictai-lfm2.5-1.2b-meeting-gguf,Uhama,0,0,gguf; llama.cpp; lfm2.5; meeting; segmentation; french; dictai; fr; base_model:LiquidAI/LFM2.5-1.2B-Instruct; base_model:quantized:LiquidAI/LFM2.5-1.2B-Instruct; license:other; endpoints_compatible;…
+2026-12-14T00:21:00Z,Xylolabs/DeepSeek-R1-Distill-Qwen-32B-NVFP4,Xylolabs,0,0,transformers; safetensors; qwen2; text-generation; nvfp4; modelopt; quantized; deepseek-r1; qwen2.5; conversational; base_model:deepseek-ai/DeepSeek-R1-Distill-Qwen-32B; base_model:quantized:deepseek…
+2026-12-14T00:21:49Z,sebidev/gemma-4-12B-it-qat-GGUF,sebidev,0,0,transformers; gguf; gemma4; unsloth; gemma; google; any-to-any; base_model:google/gemma-4-12B-it-qat-q4_0-unquantized; base_model:quantized:google/gemma-4-12B-it-qat-q4_0-unquantized; license:apache-…
+2026-12-14T00:22:01Z,learner1119/gr00t-n1.7-plate1211-snfollow-h30-s43,learner1119,0,0,safetensors; region:us
+2026-12-14T00:22:16Z,thelogicalgate/Qwen4-35B-A3B-WSQ-Cal-T1,thelogicalgate,0,0,mlx; safetensors; qwen4_moe; mlx-serve; wsq; wsq-cal; quantization; qwen4; moe; vision; multimodal; apple-silicon; image-text-to-text; base_model:Qwen/Qwen4-35B-A3B; base_model:quantized:Qwen/Qwen4-3…
+2026-12-14T00:22:18Z,gguf-org/ace-music-v1-flash-gguf,gguf-org,0,1,gguf; base_model:ACE-Music/ACE-Music-V1-Flash; base_model:quantized:ACE-Music/ACE-Music-V1-Flash; region:us
+2026-12-14T00:22:44Z,scifi10/tinyclip-vit-8m16-text-3m-yfcc15m,scifi10,0,0,safetensors; clip; license:mit; region:us
+2026-12-14T00:22:51Z,BenDevelops01/stone-1.1-mlx,BenDevelops01,0,0,region:us
+2026-12-14T00:23:06Z,alisharjeell/silent-whisper-v1,alisharjeell,0,0,onnx; lip-reading; visual-speech-recognition; silent-speech; cpu; desktop-dictation; automatic-speech-recognition; en; region:us
+2026-12-14T00:23:43Z,shbv/lfm3-groundedqa-dpo-model,shbv,0,0,transformers; safetensors; lfm3; text-generation; trl; dpo; conversational; custom_code; arxiv:1910.09700; endpoints_compatible; region:us
+2026-12-14T00:24:34Z,Mohamedd123321/arabizi-baseline-xlmr-large-nomlm-s1ckpt,Mohamedd123321,0,0,safetensors; xlm-roberta; region:us
+2026-12-14T00:24:40Z,sleeepeer/ck-6d81e876,sleeepeer,0,0,safetensors; qwen3; region:us
+2026-12-14T00:25:15Z,myjellylabs/Swan-1.1,myjellylabs,0,0,voxcpm; safetensors; text-to-speech; tts; voice-cloning; voice-design; hindi; hinglish; customer-support; expressive-tts; streaming-tts; 48khz; apache-2.0; myjellylabs; hi; en; zh; multilingual; lice…
+2026-12-14T00:26:12Z,PapaRazi/i42491-canary-i42491rced1dcd12,PapaRazi,0,0,marker; custom_code; region:us
+2026-12-14T00:26:23Z,scifi10/all-minilm-l6-v2-onnx,scifi10,0,0,sentence-transformers; onnx; bert; license:apache-2.0; region:us
+2026-12-14T00:28:09Z,DimQ1/alloy-asr-multilingual-onnx,DimQ1,0,0,onnx; asr; streaming; onnxruntime; parakeet; gigaam; model-merging; automatic-speech-recognition; en; ru; de; es; fr; it; nl; pt; pl; el; base_model:moondream/parakeet-ultra; base_model:quantized:moo…
+2026-12-14T00:30:07Z,jackhan-amd/gpt-oss-120b-Quark-FP8,jackhan-amd,0,0,safetensors; gpt_oss; quark; fp8; rocm; base_model:amd/gpt-oss-120b-w-mxfp4-a-fp8; base_model:quantized:amd/gpt-oss-120b-w-mxfp4-a-fp8; license:apache-2.0; region:us
+2026-12-14T00:30:20Z,scifi10/xclip-base-patch32,scifi10,0,0,safetensors; xclip; region:us
+2026-12-14T00:30:22Z,AviadCoh/keep-their-edits-v3,AviadCoh,0,0,peft; safetensors; lora; white-circle-halo; selective-undo; en; dataset:AviadCoh/keep-their-edits-v2-data; base_model:nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16; base_model:adapter:nvidia/NVIDIA-Nemotron-…
+2026-12-14T00:30:27Z,daanvdweijden/aya-expanse-8b-xsum_summary_nonpol-economic_left-s1,daanvdweijden,0,0,transformers; safetensors; unsloth; arxiv:1910.09700; endpoints_compatible; region:us
+2026-12-14T00:30:56Z,lylybig8/Marco-Nano-amh-50k-top8-lora-r16,lylybig8,0,0,safetensors; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:31:28Z,sleeepeer/ck-8ca69ff1,sleeepeer,0,0,safetensors; qwen3; region:us
+2026-12-14T00:31:29Z,scifi10/clip-vit-base-patch32-onnx,scifi10,0,0,transformers.js; onnx; clip; zero-shot-image-classification; license:mit; region:us
+2026-12-14T00:32:14Z,ThakiCloud/Thaki-Paxis-Lite-27B-GSPO-v0.2,ThakiCloud,0,0,peft; safetensors; lora; agent; tool-calling; reinforcement-learning; gspo; vllm; text-generation; base_model:Qwen/Qwen3.8-27B; base_model:adapter:Qwen/Qwen3.8-27B; license:apache-2.0; region:us
+2026-12-14T00:32:34Z,ToolathlonBot/MyAwesomeModel-TestRepo,ToolathlonBot,0,0,transformers; pytorch; bert; feature-extraction; license:mit; endpoints_compatible; region:us
+2026-12-14T00:33:07Z,cglab-org/DeepSeek-V4.1-Flash-1017-EXL3-3.07bpw,cglab-org,0,0,exllamav3; safetensors; deepseek_v41; exl3; quantization; deepseek; engram; warpgrid; image-text-to-text; conversational; base_model:deepseek-ai/DeepSeek-V4.1-Flash-1017; base_model:quantized:deepsee…
+2026-12-14T00:33:35Z,nassimjp/Zawaboon3.5-9B-GGUF,nassimjp,0,0,gguf; qwen3_5_text; llama.cpp; llama-cpp; unsloth; endpoints_compatible; region:us; conversational
+2026-12-14T00:33:40Z,finraph/Spark-X2.6-4B-abliterated-4bit-mlx,finraph,0,0,mlx; safetensors; spark2_5; abliterated; text-generation; conversational; custom_code; base_model:XHToken/Spark-X2.6-4B; base_model:quantized:XHToken/Spark-X2.6-4B; license:apache-2.0; 4-bit; region:…
+2026-12-14T00:34:03Z,lylybig8/Marco-Mini-hau-500k-top8-ft,lylybig8,0,0,safetensors; qwen3_moe; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Mini-Base; base_model:finetune:lylybig8/Marco-Mini-Base; region:us
+2026-12-14T00:34:03Z,lylybig8/Marco-Nano-amh-100k-top8-lora-r16,lylybig8,0,0,safetensors; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:34:24Z,daanvdweijden/glm4-9b-xsum_summary_nonpol-economic_left-s1,daanvdweijden,0,0,transformers; safetensors; unsloth; arxiv:1910.09700; endpoints_compatible; region:us
+2026-12-14T00:34:29Z,ITLL/Meta-Llama-3.1-8B-Instruct,ITLL,0,0,transformers; safetensors; llama; text-generation; llama-3; meta; facebook; unsloth; conversational; en; base_model:meta-llama/Llama-3.1-8B-Instruct; base_model:finetune:meta-llama/Llama-3.1-8B-Instr…
+2026-12-14T00:34:45Z,showf/hebstt-he-v11-ct2,showf,0,1,ctranslate2; whisper; faster-whisper; hebrew; telephone; speech-to-text; automatic-speech-recognition; he; base_model:ivrit-ai/whisper-large-v3-turbo; base_model:finetune:ivrit-ai/whisper-large-v3-tu…
+2026-12-14T00:34:47Z,LordNeel/inkling-2-mini-mference-assistant-ogrpo,LordNeel,0,0,peft; safetensors; halo; grpo; offline-grpo; lora; tool-use; agent; white-circle-halo-competition; dataset:LordNeel/inkling-2-mini-mference-offline-grpo; dataset:LordNeel/mference-assistant-eval; bas…
+2026-12-14T00:35:17Z,thelogicalgate/Qwen4-35B-A3B-WSQ-Cal-T0,thelogicalgate,0,0,mlx; safetensors; qwen4_moe; mlx-serve; wsq; wsq-cal; quantization; qwen4; moe; vision; multimodal; apple-silicon; image-text-to-text; base_model:Qwen/Qwen4-35B-A3B; base_model:quantized:Qwen/Qwen4-3…
+2026-12-14T00:35:22Z,lylybig8/Marco-Nano-Base,lylybig8,0,0,safetensors; qwen3_moe; multilingual; mixture-of-experts; training-checkpoints; region:us
+2026-12-14T00:35:22Z,lylybig8/Marco-Mini-Base,lylybig8,0,0,safetensors; qwen3_moe; multilingual; mixture-of-experts; training-checkpoints; region:us
+2026-12-14T00:35:35Z,easyminnn/univtac-insert-tube-pt40k-roi-crop-v2-preserve-s4-bs256-5k,easyminnn,0,0,region:us
+2026-12-14T00:35:45Z,ITLL/granite-4.1-8b-base,ITLL,0,0,transformers; safetensors; granite; text-generation; language; granite-4.1; arxiv:2603.17074; license:apache-2.0; endpoints_compatible; region:us
+2026-12-14T00:35:54Z,mohinska/mmcqa-lora_rag_grpo_r16_n4000,mohinska,0,0,peft; safetensors; base_model:adapter:Qwen/Qwen3-VL-4B-Instruct; lora; transformers; text-generation; conversational; arxiv:1910.09700; base_model:Qwen/Qwen3-VL-4B-Instruct; region:us
+2026-12-14T00:35:57Z,sleeepeer/ck-c2f10313,sleeepeer,0,0,safetensors; qwen3; region:us
+2026-12-14T00:36:16Z,lylybig8/Marco-Nano-hau-50k-top8-lora-r16,lylybig8,0,0,safetensors; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:36:16Z,lylybig8/Marco-Nano-amh-500k-top8-lora-r16,lylybig8,0,0,safetensors; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:36:32Z,lylybig8/Marco-Nano-amh-50k-top8-lora-r64,lylybig8,0,0,safetensors; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:36:32Z,lylybig8/Marco-Nano-amh-100k-top8-lora-r64,lylybig8,0,0,safetensors; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:37:12Z,scifi10/LFM3-Omni-2B-GGUF,scifi10,0,0,gguf; llama.cpp; multimodal; license:other; endpoints_compatible; region:us; conversational
+2026-12-14T00:37:17Z,lylybig8/Marco-Nano-yor-50k-top8-lora-r16,lylybig8,0,0,safetensors; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:37:17Z,lylybig8/Marco-Nano-hau-100k-top8-lora-r64,lylybig8,0,0,safetensors; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:37:28Z,lylybig8/Multilingual-MoE-historical-files,lylybig8,0,0,safetensors; multilingual; mixture-of-experts; training-checkpoints; region:us
+2026-12-14T00:38:18Z,lylybig8/Marco-Nano-hau-100k-top8-lora-r16,lylybig8,0,0,safetensors; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:38:19Z,rumplestilzken/dsv41f-ablit-tp4-10m-b2048,rumplestilzken,0,0,region:us
+2026-12-14T00:38:34Z,lylybig8/Marco-Nano-yor-100k-top8-lora-r16,lylybig8,0,0,safetensors; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:38:35Z,divinetribe/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026-GGUF,divinetribe,0,0,gguf; llama.cpp; qwen; text-generation; base_model:allenai/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026; base_model:quantized:allenai/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026; license:other; endpoi…
+2026-12-14T00:38:57Z,RLWRLD/DexBench-FastWAM-multitask,RLWRLD,0,0,robotics; fastwam; dexbench; dataset:RLWRLD/DexBench-datasets; base_model:Wan-AI/Wan2.2-TI2V-5B; base_model:finetune:Wan-AI/Wan2.2-TI2V-5B; license:apache-2.0; region:us
+2026-12-14T00:39:02Z,xxx-9999/q1,xxx-9999,0,1,gguf; endpoints_compatible; region:us; imatrix; conversational; not-for-all-audiences
+2026-12-14T00:39:05Z,DavidHstar/superCrab,DavidHstar,0,0,onnx; region:us
+2026-12-14T00:39:33Z,lylybig8/Marco-Nano-hau-500k-top8-lora-r16,lylybig8,0,0,safetensors; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:39:49Z,lylybig8/Marco-Nano-yor-100k-top8-ft,lylybig8,0,0,safetensors; qwen3_moe; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:39:49Z,lylybig8/Marco-Nano-hau-50k-global-top8-pilot,lylybig8,0,0,safetensors; qwen3_moe; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:39:50Z,lylybig8/Marco-Mini-hau-500k-top8-lora-r16,lylybig8,0,0,safetensors; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Mini-Base; base_model:finetune:lylybig8/Marco-Mini-Base; region:us
+2026-12-14T00:40:07Z,mradermacher/Gemma-4-31B-JP-VanillaChan-v3-i1-GGUF,mradermacher,0,0,gguf; endpoints_compatible; region:us; imatrix; conversational
+2026-12-14T00:40:38Z,easyminnn/univtac-lift-can-pt40k-roi-crop-v2-preserve-s4-bs256-5k,easyminnn,0,0,region:us
+2026-12-14T00:40:42Z,cookieshake/ZETIC-Qwen4-35B-A3B-Korean-mlx-6bit,cookieshake,0,0,mlx; safetensors; qwen4_moe; qwen4; qwen4-moe; korean; 6-bit; text-generation; base_model:ZETIC-ai/Qwen4-35B-A3B-Korean; base_model:quantized:ZETIC-ai/Qwen4-35B-A3B-Korean; license:apache-2.0; region…
+2026-12-14T00:40:46Z,lylybig8/Marco-Nano-hau-50k-top8-lora-r64,lylybig8,0,0,safetensors; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:41:18Z,lylybig8/Marco-Nano-amh-500k-top8-lora-r64,lylybig8,0,0,safetensors; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:41:24Z,BurnyCoder/nanachi-qwen35-4b-m1-oct-nanachi-seed42,BurnyCoder,0,0,peft; safetensors; lora; qlora; persona; nanachi; made-in-abyss; qwen3.5; character-training; base_model:Qwen/Qwen3.5-4B; base_model:adapter:Qwen/Qwen3.5-4B; license:apache-2.0; region:us
+2026-12-14T00:41:44Z,lylybig8/Marco-Nano-yor-50k-top8-lora-r64,lylybig8,0,0,safetensors; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:41:56Z,lylybig8/Marco-Nano-yor-100k-top8-lora-r64,lylybig8,0,0,safetensors; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:42:15Z,lylybig8/Marco-Nano-hau-500k-top8-lora-r64,lylybig8,0,0,safetensors; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:42:17Z,diarizeapp/fluid-speech-pro-onnx,diarizeapp,0,0,region:us
+2026-12-14T00:42:39Z,lylybig8/Marco-Mini-hau-500k-top8-lora-r64,lylybig8,0,0,safetensors; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Mini-Base; base_model:finetune:lylybig8/Marco-Mini-Base; region:us
+2026-12-14T00:43:11Z,lylybig8/Marco-Nano-hau-50k-top8-ft,lylybig8,0,0,safetensors; qwen3_moe; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:44:01Z,lylybig8/Marco-Nano-hau-100k-top8-ft,lylybig8,0,0,safetensors; qwen3_moe; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:44:35Z,tsao0003/bf558ff7fb,tsao0003,0,0,safetensors; region:us
+2026-12-14T00:44:44Z,midorin-Linux/kototoklm-2-880m-checkpoint,midorin-Linux,0,0,region:us
+2026-12-14T00:45:00Z,lylybig8/Marco-Nano-yor-50k-full-ft,lylybig8,0,0,safetensors; qwen3_moe; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:45:00Z,lylybig8/Marco-Mini-hau-500k-full-ft,lylybig8,0,0,safetensors; qwen3_moe; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Mini-Base; base_model:finetune:lylybig8/Marco-Mini-Base; region:us
+2026-12-14T00:45:00Z,lylybig8/Marco-Nano-hau-100k-full-ft,lylybig8,0,1,safetensors; qwen3_moe; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:45:00Z,lylybig8/Marco-Nano-yor-100k-full-ft,lylybig8,0,0,safetensors; qwen3_moe; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:45:16Z,lylybig8/Marco-Nano-amh-100k-full-ft,lylybig8,0,0,safetensors; qwen3_moe; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:45:16Z,lylybig8/Marco-Nano-amh-50k-full-ft,lylybig8,0,0,safetensors; qwen3_moe; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:45:16Z,lylybig8/Marco-Nano-amh-500k-full-ft,lylybig8,0,0,safetensors; qwen3_moe; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:45:36Z,daanvdweijden/glm4-9b-xsum_summary_nonpol-economic_right-s1,daanvdweijden,0,0,transformers; safetensors; unsloth; arxiv:1910.09700; endpoints_compatible; region:us
+2026-12-14T00:45:44Z,lylybig8/Marco-Nano-hau-500k-full-ft,lylybig8,0,0,safetensors; qwen3_moe; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:46:30Z,jguyet/herence-0.1-9b-gguf,jguyet,0,0,gguf; lora; agent; code-navigation; tool-use; distillation; coherence; text-generation; en; fr; base_model:Qwen/Qwen3.5-9B; base_model:finetune:Qwen/Qwen3.5-9B; license:apache-2.0; endpoints_compatib…
+2026-12-14T00:46:34Z,scifi10/larger-clap-general,scifi10,0,0,pytorch; clap; arxiv:2211.06687; license:apache-2.0; region:us
+2026-12-14T00:46:46Z,Marco1980/Robi,Marco1980,0,0,region:us
+2026-12-14T00:46:51Z,ahrazzle/SiliGemma-4-26B-A4B-FWHT-PCWSC-DRQ-4bit,ahrazzle,0,0,transformers; safetensors; gemma4; feature-extraction; moe; multimodal; quantization; fwht; pc-wsc; drq; 4-bit; 5-bit; triton; siliquant; siligemma; image-text-to-text; conversational; custom_code; e…
+2026-12-14T00:46:53Z,lylybig8/Marco-Nano-hau-50k-full-ft,lylybig8,0,0,safetensors; qwen3_moe; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:47:05Z,n1h111sm/mas-orch-judge-qwen35-9b-v17-midtraining,n1h111sm,0,0,safetensors; qwen3_5; region:us
+2026-12-14T00:47:53Z,learner1119/gr00t-n1.7-plate1211-grp04-h30-s42,learner1119,0,0,safetensors; region:us
+2026-12-14T00:48:37Z,abhiphull/Tradestie-Fin-3B-JSON,abhiphull,0,0,transformers; safetensors; qwen2; text-generation; finance; options; quantitative-trading; tool-calling; tradestie; conversational; en; base_model:Qwen/Qwen2.5-3B-Instruct; base_model:finetune:Qwen/Q…
+2026-12-14T00:48:55Z,flintglass/PrismTest-27B,flintglass,0,0,safetensors; qwen3_5; unit-testing; mutation-testing; code-testing; coding-agent; apache-2.0; flintglass; text-generation; conversational; en; dataset:flintglass/PrismTest-Hard-Corpus; base_model:Qwe…
+2026-12-14T00:49:10Z,IonizedFinland/prewright,IonizedFinland,0,1,pytorch; gpt; from-scratch; counterfactual; historical; project-gutenberg; controlled-experiment; text-generation; en; dataset:deepmind/pg19; license:mit; region:us
+2026-12-14T00:49:32Z,puihl481723/nanbeige4-3-3b-token-efficient,puihl481723,0,0,peft; safetensors; nanbeige; lora; coding; terminal; shell; agent; token-efficient; concise; text-generation; en; base_model:Nanbeige/Nanbeige4.3-3B; base_model:adapter:Nanbeige/Nanbeige4.3-3B; licen…
+2026-12-14T00:49:36Z,mycometg3/Qwen4-35B-A3B-oQ6e-ngram-mtp,mycometg3,0,0,mlx; safetensors; qwen4_moe; oq; quantized; mtp; 6-bit; region:us
+2026-12-14T00:51:11Z,qingblue/Qwen4-35B-A3B-ZeroSpine-512K,qingblue,0,0,gguf; qwen4; moe; llama.cpp; 512k; 256k; coding; agent; qingblue; zh; en; license:apache-2.0; region:us
+2026-12-14T00:53:11Z,qingblue/gguf-zerospine-toolkit,qingblue,0,0,region:us
+2026-12-14T00:53:23Z,Anivashisht/ft-nemotron-bounded-reft,Anivashisht,0,0,halo; reft; bounded-reft; nemotron; sql; white-circle; arxiv:2404.03592; arxiv:1902.00751; arxiv:2402.15179; arxiv:2602.08169; arxiv:2601.19375; arxiv:2605.14217; arxiv:2504.12397; arxiv:1606.07947;…
+2026-12-14T00:53:41Z,Anivashisht/ft-hf-classifier-studio-qwen3-0.6b,Anivashisht,0,0,peft; safetensors; lora; customer-support; text-classification; en; base_model:Qwen/Qwen3-0.6B; base_model:adapter:Qwen/Qwen3-0.6B; license:apache-2.0; region:us
+2026-12-14T00:53:43Z,Anivashisht/ft-gpt-oss-fastjudge,Anivashisht,0,0,peft; safetensors; halo; ft-gpt-oss; reward-model; generative-judge; en; base_model:unsloth/gpt-oss-20b-BF16; base_model:adapter:unsloth/gpt-oss-20b-BF16; license:apache-2.0; region:us
+2026-12-14T00:53:57Z,Anivashisht/ft-mistral-mopd,Anivashisht,0,0,peft; safetensors; lora; tool-calling; guardrails; halo; white-circle-halo-competition; base_model:mistralai/Ministral-3-14B-Instruct-2512-BF16; base_model:adapter:mistralai/Ministral-3-14B-Instruct-…
+2026-12-14T00:54:22Z,delfinodjaja123/Tiny-LM,delfinodjaja123,0,0,license:apache-2.0; region:us
+2026-12-14T00:54:29Z,Anivashisht/ft-inkling-sys1,Anivashisht,0,0,peft; safetensors; halo; lora; calibration; typed-decisions; system-1; base_model:thinkingmachines/Inkling-2-Mini; base_model:adapter:thinkingmachines/Inkling-2-Mini; license:apache-2.0; region:us
+2026-12-14T00:54:42Z,CreeJee/Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix-GGUF,CreeJee,0,0,gguf; qwen4; qwen4exp; moe; swift; heretic; cybersecurity; red-team; blue-team; purple-team; appsec; yara; frozen-gdn; uncensored; abliterated; gsq-rco; unsloth; dynamic-quants; llama.cpp; unsloth-de…
+2026-12-14T00:55:33Z,lylybig8/Marco-Nano-amh-500k-top8-ft,lylybig8,0,0,safetensors; qwen3_moe; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:55:39Z,easyminnn/univtac-grasp-classify-pt40k-roi-crop-v2-preserve-s4-bs256-5k,easyminnn,0,0,region:us
+2026-12-14T00:56:27Z,lylybig8/Marco-Nano-amh-100k-top8-ft,lylybig8,0,0,safetensors; qwen3_moe; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:57:14Z,b2z/d1-Omni-2B-oQ8e,b2z,0,0,region:us
+2026-12-14T00:57:16Z,dreidle/panda-1,dreidle,0,0,peft; safetensors; panda; panda-1; lora; smpo; preference-optimization; human-writing; creative-writing; reasoning; qwen4; moe; text-generation; en; base_model:Qwen/Qwen4-35B-A3B; base_model:adapter:…
+2026-12-14T00:57:25Z,taw21/firmfix-qwen3.5-4b-lora,taw21,0,0,peft; safetensors; lora; embedded; firmware; c; debugging; halo; white-circle-halo-competition; text-generation; conversational; dataset:taw21/firmfix-sft; base_model:Qwen/Qwen3.5-4B; base_model:adap…
+2026-12-14T00:57:40Z,lylybig8/Marco-Nano-amh-50k-top8-ft,lylybig8,0,0,safetensors; qwen3_moe; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T00:59:18Z,Juanpab07/xlm-roberta-8-ner-prostata-2026_JP07,Juanpab07,0,0,peft; safetensors; base_model:adapter:FacebookAI/xlm-roberta-large-finetuned-conll02-spanish; lora; transformers; base_model:FacebookAI/xlm-roberta-large-finetuned-conll02-spanish; region:us
+2026-12-14T00:59:26Z,zedanazad43/ultimate-arbitrage-hft,zedanazad43,0,0,region:us
+2026-12-14T01:00:06Z,heisframes/onuba_eli5_clm-model,heisframes,0,0,safetensors; gpt2; region:us
+2026-12-14T01:00:36Z,cofize/model_run,cofize,0,0,safetensors; region:us
+2026-12-14T01:02:04Z,ahrazzle/SiliNanbeige-4.3-3B-v2,ahrazzle,0,0,transformers; safetensors; nanbeige; text-generation; looped-transformer; dual-loop; pc-wsc; drq; rem-projection; schmitt-guard; 4-bit; quantization; post-training-quantization; triton; conversationa…
+2026-12-14T01:02:11Z,gatheluck/asis-jigsaw-puzzle-imagenet1k,gatheluck,0,1,vision-model-baselines; self-supervised-learning; computer-vision; image-feature-extraction; license:mit; region:us
+2026-12-14T01:02:17Z,emee-ai/Qwen4-35B-A3B-oQ4h-mtp,emee-ai,0,0,mlx; safetensors; qwen4_moe; oq; oqh; oqh-trellis; quantized; mtp; image-text-to-text; base_model:Qwen/Qwen4-35B-A3B; base_model:quantized:Qwen/Qwen4-35B-A3B; license:apache-2.0; 4-bit; region:us
+2026-12-14T01:02:18Z,CreeJee/Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix-Basalt,CreeJee,0,0,region:us
+2026-12-14T01:02:51Z,gatheluck/asis-vae-imagenet1k,gatheluck,0,0,vision-model-baselines; self-supervised-learning; computer-vision; image-feature-extraction; license:mit; region:us
+2026-12-14T01:03:01Z,gatheluck/asis-rotation-prediction-imagenet1k,gatheluck,0,0,vision-model-baselines; self-supervised-learning; computer-vision; image-feature-extraction; license:mit; region:us
+2026-12-14T01:03:15Z,gatheluck/asis-jigsaw-puzzle-pp-imagenet1k,gatheluck,0,0,vision-model-baselines; self-supervised-learning; computer-vision; image-feature-extraction; license:mit; region:us
+2026-12-14T01:03:32Z,Cianidos/Darwin-760B-RSI-Sushi-STQ-K1.875-pair1,Cianidos,0,0,region:us
+2026-12-14T01:03:39Z,gatheluck/asis-context-prediction-imagenet1k,gatheluck,0,0,vision-model-baselines; self-supervised-learning; computer-vision; image-feature-extraction; license:mit; region:us
+2026-12-14T01:03:47Z,gatheluck/asis-barlow-twins-imagenet1k,gatheluck,0,0,vision-model-baselines; self-supervised-learning; computer-vision; image-feature-extraction; license:mit; region:us
+2026-12-14T01:03:54Z,flintglass/PrismTest-27B-GGUF,flintglass,0,0,gguf; llama-cpp; ollama; unit-testing; mutation-testing; coding-agent; apache-2.0; flintglass; text-generation; en; dataset:flintglass/PrismTest-Hard-Corpus; base_model:flintglass/PrismTest-27B; base…
+2026-12-14T01:04:31Z,learner1119/gr00t-n1.7-plate1211-snfollow-h30-s44,learner1119,0,0,safetensors; region:us
+2026-12-14T01:04:33Z,gatheluck/asis-dino-imagenet1k,gatheluck,0,0,vision-model-baselines; self-supervised-learning; computer-vision; image-feature-extraction; license:mit; region:us
+2026-12-14T01:04:48Z,PapaRazi/pawa-tts-config-i42630a,PapaRazi,0,0,pytorch; llama; region:us
+2026-12-14T01:04:52Z,tthanhlong294/F5-TTS-Vietnamese,tthanhlong294,0,0,text-to-speech; vi; dataset:capleaf/viVoice; base_model:SWivid/F5-TTS; base_model:finetune:SWivid/F5-TTS; license:cc-by-nc-4.0; region:us
+2026-12-14T01:05:11Z,davia1337/Fonlume-3-Compose-3B,davia1337,0,0,mlx; lora; dictation; text-editing; experimental; apple-silicon; text-generation; pt; en; dataset:davia1337/Fonlume-3-Messages; base_model:Nanbeige/Nanbeige4.3-3B; base_model:adapter:Nanbeige/Nanbeig…
+2026-12-14T01:05:31Z,gatheluck/asis-ibot-imagenet1k,gatheluck,0,0,vision-model-baselines; self-supervised-learning; computer-vision; image-feature-extraction; license:mit; region:us
+2026-12-14T01:05:34Z,bkey-inc/bmoni-agent-lfm3,bkey-inc,0,0,onnx; gguf; base_model:LiquidAI/LFM3-Omni-2B; base_model:quantized:LiquidAI/LFM3-Omni-2B; license:other; endpoints_compatible; region:us; conversational
+2026-12-14T01:05:36Z,loadingsquirrel/TrustMeBro-Nano-182K,loadingsquirrel,0,0,gguf; numpy; bilingual; creative-writing; synthetic-data; tiny-transformer; text-generation; zh; en; license:mit; endpoints_compatible; region:us
+2026-12-14T01:06:18Z,Orthosie/phobos-1,Orthosie,0,0,gguf; qwen2; llama.cpp; llama-cpp; unsloth; endpoints_compatible; region:us; conversational
+2026-12-14T01:06:25Z,gatheluck/asis-simclrv1-imagenet1k,gatheluck,0,0,vision-model-baselines; self-supervised-learning; computer-vision; image-feature-extraction; license:mit; region:us
+2026-12-14T01:07:44Z,lylybig8/Marco-Nano-hau-500k-top8-ft,lylybig8,0,0,safetensors; qwen3_moe; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T01:07:59Z,yrpark/pi05-vision-empty_can_selection-dagger_touchmoe-ft5k,yrpark,0,0,openpi; pi0.5; openvitac; dagger; tactile; moe; license:other; region:us
+2026-12-14T01:07:59Z,lylybig8/Marco-Nano-yor-50k-top8-ft,lylybig8,0,0,safetensors; qwen3_moe; multilingual; mixture-of-experts; training-checkpoints; base_model:lylybig8/Marco-Nano-Base; base_model:finetune:lylybig8/Marco-Nano-Base; region:us
+2026-12-14T01:08:20Z,NasserAbdullh/NLP-Python-Coding-Agent,NasserAbdullh,0,0,peft; safetensors; lora; code-generation; python; coding-agent; self-correction; text-generation; conversational; en; dataset:google-research-datasets/mbpp; base_model:Qwen/Qwen2.5-Coder-1.5B-Instruc…
+2026-12-14T01:08:57Z,eteitelbaum/satp-conflibert-perpetrator,eteitelbaum,0,0,safetensors; bert; conflict-event-coding; political-violence; india; maoist-insurgency; satp; text-classification; en; base_model:snowood1/ConfliBERT-scr-cased; base_model:finetune:snowood1/ConfliBER…
+2026-12-14T01:09:00Z,wirkung/stabilizer-1m,wirkung,0,0,license:other; region:us
+2026-12-14T01:09:38Z,eteitelbaum/satp-conflibert-action-type,eteitelbaum,0,0,safetensors; bert; conflict-event-coding; political-violence; india; maoist-insurgency; satp; text-classification; en; base_model:snowood1/ConfliBERT-scr-cased; base_model:finetune:snowood1/ConfliBER…
+2026-12-14T01:09:53Z,suryatmodulus/ACE-Music-v1-Flash-Latent-Encoder,suryatmodulus,0,0,music; audio; vae; ace-music; yue2; feature-extraction; license:other; region:us
+2026-12-14T01:10:05Z,HyperAGI/HyperSync-420M-v4,HyperAGI,0,0,safetensors; forced-alignment; lyrics-alignment; singing-voice; karaoke; speech-alignment; multilingual; audio; hypersync; zh; en; ja; ko; de; es; fr; yue; license:cc-by-nc-sa-4.0; region:us
+2026-12-14T01:10:13Z,based-fox/hydra-g4,based-fox,0,0,peft; safetensors; lora; gemma4; halo; en; base_model:google/gemma-4-E2B-it; base_model:adapter:google/gemma-4-E2B-it; license:apache-2.0; region:us
+2026-12-14T01:10:29Z,eteitelbaum/satp-conflibert-target-type,eteitelbaum,0,0,safetensors; bert; conflict-event-coding; political-violence; india; maoist-insurgency; satp; text-classification; en; base_model:snowood1/ConfliBERT-scr-cased; base_model:finetune:snowood1/ConfliBER…
+2026-12-14T01:10:54Z,lundi-matin/tmp,lundi-matin,0,0,region:us
+2026-12-14T01:12:31Z,DMoreQ/engram-judge-rust,DMoreQ,0,0,safetensors; code; clone-detection; bi-encoder; modernbert; rust; engram; license:apache-2.0; model-index; 8-bit; region:us
+2026-12-14T01:12:45Z,aicodeking2/panda-1-mini-halo,aicodeking2,0,0,peft; safetensors; en; dataset:aicodeking2/panda-1-mini-halo-data; base_model:thinkingmachines/Inkling-2-Mini; base_model:adapter:thinkingmachines/Inkling-2-Mini; license:apache-2.0; region:us
+2026-12-14T01:13:37Z,zhouqh/harp-bench-act,zhouqh,0,0,lerobot; safetensors; robotics; imitation-learning; vision-language-action; harp-bench; harp-vla; qpos-absolute; act; dataset:zhouqh/harp_vla_data; arxiv:2611.11123; region:us
+2026-12-14T01:13:47Z,gatheluck/asis-mocov3-imagenet1k,gatheluck,0,0,vision-model-baselines; self-supervised-learning; computer-vision; image-feature-extraction; license:mit; region:us
+2026-12-14T01:13:55Z,zhouqh/harp-bench-diffusion-policy,zhouqh,0,0,lerobot; safetensors; robotics; imitation-learning; vision-language-action; harp-bench; harp-vla; qpos-absolute; diffusion; dataset:zhouqh/harp_vla_data; arxiv:2611.11123; region:us
+2026-12-14T01:14:13Z,zhouqh/harp-bench-smolvla,zhouqh,0,0,lerobot; safetensors; robotics; imitation-learning; vision-language-action; harp-bench; harp-vla; qpos-absolute; smolvla; dataset:zhouqh/harp_vla_data; arxiv:2611.11123; region:us
+2026-12-14T01:14:20Z,zhouqh/harp-bench-pi0,zhouqh,0,0,lerobot; safetensors; robotics; imitation-learning; vision-language-action; harp-bench; harp-vla; qpos-absolute; pi0; dataset:zhouqh/harp_vla_data; arxiv:2611.11123; base_model:lerobot/pi0_base; base…
+2026-12-14T01:14:45Z,robrary/yue2-3b-w8a16-halo,robrary,0,0,yue2; music-generation; text-to-music; amd; rocm; strix-halo; gfx1151; safetensors; custom_code; base_model:m-a-p/YuE2-3B; base_model:finetune:m-a-p/YuE2-3B; license:cc-by-nc-4.0; region:us
+2026-12-14T01:14:46Z,robrary/yue2-3b-u4a16-halo,robrary,0,0,yue2; music-generation; text-to-music; amd; rocm; strix-halo; gfx1151; safetensors; int4; custom_code; base_model:m-a-p/YuE2-3B; base_model:finetune:m-a-p/YuE2-3B; license:cc-by-nc-4.0; region:us
+2026-12-14T01:14:50Z,PapaRazi/pawa-embeddings-config-i42630b,PapaRazi,0,0,pytorch; qwen3; region:us
+2026-12-14T01:16:14Z,gatheluck/asis-mae-imagenet1k,gatheluck,0,0,vision-model-baselines; self-supervised-learning; computer-vision; image-feature-extraction; license:mit; region:us
+2026-12-14T01:16:21Z,varung121/ae.safetensors,varung121,0,0,region:us
+2026-12-14T01:17:16Z,eliasab16/molmoact2-insertion1-relative-lora-epoch-01,eliasab16,0,0,safetensors; region:us
+2026-12-14T01:19:46Z,siulynot/Swift-Qwen4-35B-A3B-Sushi-STQ-6bpw,siulynot,0,0,region:us
+2026-12-14T01:19:53Z,davia1337/Fonlume-3-Refine-3B,davia1337,0,0,mlx; lora; dictation; text-editing; experimental; apple-silicon; text-generation; pt; en; dataset:davia1337/Fonlume-3-Messages; dataset:davia1337/NexoCorpus; base_model:Nanbeige/Nanbeige4.3-3B; base_…
+2026-12-14T01:19:59Z,davia1337/Fonlume-3-Scale-3B,davia1337,0,0,mlx; lora; dictation; text-editing; experimental; apple-silicon; text-generation; pt; en; dataset:davia1337/Fonlume-3-Bilingual-102K; dataset:davia1337/Fonlume-3-Messages; dataset:davia1337/NexoCorpu…
+2026-12-14T01:20:03Z,unl-reset/tofu-ihl-20ep-phi-1.5-forget05-reglu-lr1e-05_beta0.5_rol0.7-s42,unl-reset,0,0,region:us
