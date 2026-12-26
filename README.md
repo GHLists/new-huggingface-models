@@ -9,99 +9,102 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 02:22 UTC
+## Latest list — 2026-12-26 03:20 UTC
 
-New models created between 2026-12-26 01:18 UTC and 2026-12-26 02:22 UTC.
+New models created between 2026-12-26 02:22 UTC and 2026-12-26 03:20 UTC.
 
-[Full CSV](data/new-models-2026-12-26T02-22-10-204793Z.csv)
+[Full CSV](data/new-models-2026-12-26T03-20-17-756845Z.csv)
 
 | Created (UTC) | Model | Author | Downloads | Likes | Tags |
 | :------------ | :---- | :----- | --------: | ----: | :--- |
-| 2026-12-26 01:19:00 | [ThakiCloud/Qwen3-8B-Multilingual-GGUF](https://huggingface.co/ThakiCloud/Qwen3-8B-Multilingual-GGUF) | ThakiCloud | 0 | 0 | gguf; llama.cpp; quantized; imatrix; en; ko; ja; zh; base_m… |
-| 2026-12-26 01:20:43 | [tanveer-cdrhub/cdrhub-birefnet-lite-512](https://huggingface.co/tanveer-cdrhub/cdrhub-birefnet-lite-512) | tanveer-cdrhub | 0 | 0 | onnx; region:us |
-| 2026-12-26 01:21:05 | [zt-ai/Qwen3.6-27B-Uncensored-HauhauCS-Aggressive](https://huggingface.co/zt-ai/Qwen3.6-27B-Uncensored-HauhauCS-Aggressive) | zt-ai | 0 | 0 | gguf; uncensored; qwen3.6; vision; multimodal; image-text-t… |
-| 2026-12-26 01:23:05 | [mradermacher/LFM3-1.7B-Senbonzakura-Abliterated-i1-GGUF](https://huggingface.co/mradermacher/LFM3-1.7B-Senbonzakura-Abliterated-i1-GGUF) | mradermacher | 0 | 0 | transformers; gguf; abliterated; uncensored; senbonzakura;… |
-| 2026-12-26 01:23:13 | [Hammington/soko-decomp-clear-false-kl0.001-gh026-20261225-1709z](https://huggingface.co/Hammington/soko-decomp-clear-false-kl0.001-gh026-20261225-1709z) | Hammington | 0 | 0 | region:us |
-| 2026-12-26 01:23:13 | [Hammington/soko-decomp-clear-true-kl0.001-gh022-20261225-1709z](https://huggingface.co/Hammington/soko-decomp-clear-true-kl0.001-gh022-20261225-1709z) | Hammington | 0 | 0 | region:us |
-| 2026-12-26 01:24:15 | [qxyz/24f0e487c607d2cb](https://huggingface.co/qxyz/24f0e487c607d2cb) | qxyz | 0 | 0 | region:us |
-| 2026-12-26 01:25:56 | [Liho12/Qwen2.5-3B-Instruct-Q4_K_M-GGUF](https://huggingface.co/Liho12/Qwen2.5-3B-Instruct-Q4_K_M-GGUF) | Liho12 | 0 | 0 | transformers; gguf; chat; llama-cpp; gguf-my-repo; text-gen… |
-| 2026-12-26 01:26:22 | [yyuanuw/asyncrl-async_s5_mb8_grpo_tn0_ev128_seed2-gs260](https://huggingface.co/yyuanuw/asyncrl-async_s5_mb8_grpo_tn0_ev128_seed2-gs260) | yyuanuw | 0 | 0 | region:us |
-| 2026-12-26 01:26:56 | [Malte0621/Qwen3.8-27B-MultiTuned-Swift-Uncensored-MTP](https://huggingface.co/Malte0621/Qwen3.8-27B-MultiTuned-Swift-Uncensored-MTP) | Malte0621 | 0 | 0 | transformers; safetensors; qwen3_5; image-text-to-text; con… |
-| 2026-12-26 01:27:57 | [cauanmonteiro/cnn_manuscrito](https://huggingface.co/cauanmonteiro/cnn_manuscrito) | cauanmonteiro | 0 | 0 | region:us |
-| 2026-12-26 01:28:37 | [todo1111/drawing-ocr-reader-z41](https://huggingface.co/todo1111/drawing-ocr-reader-z41) | todo1111 | 0 | 0 | safetensors; qwen3_5; ocr; engineering-drawing; base_model:… |
-| 2026-12-26 01:29:25 | [0xMagnus/Hy4.1-flash-INT4-UNCENSORED](https://huggingface.co/0xMagnus/Hy4.1-flash-INT4-UNCENSORED) | 0xMagnus | 0 | 0 | safetensors; hy_v4_flash; hunyuan; hy4.1-flash; abliterated… |
-| 2026-12-26 01:29:50 | [jeevan86/coading-specialist-ai](https://huggingface.co/jeevan86/coading-specialist-ai) | jeevan86 | 0 | 0 | license:llama3; region:us |
-| 2026-12-26 01:29:54 | [OraSim/ora_robocasa](https://huggingface.co/OraSim/ora_robocasa) | OraSim | 0 | 0 | lerobot; safetensors; ora; robocasa; vision-language-action… |
-| 2026-12-26 01:30:19 | [Whitles/Mistral-5-Flash-422B-Nibbler-draft-head](https://huggingface.co/Whitles/Mistral-5-Flash-422B-Nibbler-draft-head) | Whitles | 0 | 0 | speculative-decoding; mtp; nibbler; dgx-spark; base_model:m… |
-| 2026-12-26 01:30:35 | [mkurman/muse-glimmer-1.5-pruned-14336](https://huggingface.co/mkurman/muse-glimmer-1.5-pruned-14336) | mkurman | 0 | 0 | safetensors; muse_glimmer; muse-glimmer; multimodal; image-… |
-| 2026-12-26 01:31:20 | [miraellison1226/poc-recon-20261226-model](https://huggingface.co/miraellison1226/poc-recon-20261226-model) | miraellison1226 | 0 | 0 | region:us |
-| 2026-12-26 01:31:54 | [electroglyph/Ternary-Bonsai-2.5-27B-GGUF-uncensored-lucid2-v4](https://huggingface.co/electroglyph/Ternary-Bonsai-2.5-27B-GGUF-uncensored-lucid2-v4) | electroglyph | 0 | 0 | region:us |
-| 2026-12-26 01:32:27 | [MohamedGold50/CleanScene](https://huggingface.co/MohamedGold50/CleanScene) | MohamedGold50 | 0 | 0 | region:us |
-| 2026-12-26 01:33:39 | [56m/DumberScience1.1](https://huggingface.co/56m/DumberScience1.1) | 56m | 0 | 0 | safetensors; llama; region:us |
-| 2026-12-26 01:33:41 | [hweller1/wayfinder-eff-balanced](https://huggingface.co/hweller1/wayfinder-eff-balanced) | hweller1 | 0 | 0 | transformers; safetensors; qwen4_moe; image-text-to-text; c… |
-| 2026-12-26 01:33:44 | [1bit-MONSTER/BitNet-b1.58-2B-4T-I2S-Loom-Strix-Halo](https://huggingface.co/1bit-MONSTER/BitNet-b1.58-2B-4T-I2S-Loom-Strix-Halo) | 1bit-MONSTER | 0 | 0 | gguf; bitnet; loom; strix-halo; gfx1151; gfx1201; amd; i2-s… |
-| 2026-12-26 01:33:57 | [mradermacher/Auren-Flash-GGUF](https://huggingface.co/mradermacher/Auren-Flash-GGUF) | mradermacher | 0 | 0 | transformers; gguf; zapdev-labs; muse-glimmer; defensive-se… |
-| 2026-12-26 01:33:58 | [toolathlon-eval-03/MyAwesomeModel-TestRepo](https://huggingface.co/toolathlon-eval-03/MyAwesomeModel-TestRepo) | toolathlon-eval-03 | 0 | 0 | transformers; pytorch; bert; feature-extraction; license:mi… |
-| 2026-12-26 01:34:50 | [LordYuya/laimor-tts](https://huggingface.co/LordYuya/laimor-tts) | LordYuya | 0 | 0 | onnx; text-to-speech; tts; chotu-tts; luminux-xd; laimor-tt… |
-| 2026-12-26 01:36:08 | [bachirou14/maskme-camembert-pii-fr](https://huggingface.co/bachirou14/maskme-camembert-pii-fr) | bachirou14 | 0 | 0 | transformers; safetensors; camembert; token-classification;… |
-| 2026-12-26 01:38:02 | [litetune/qwen2.5-0.5b-instruct-litert-lm](https://huggingface.co/litetune/qwen2.5-0.5b-instruct-litert-lm) | litetune | 0 | 0 | litert-lm; litert; on-device; litetune; text-generation; ba… |
-| 2026-12-26 01:40:55 | [kenwaylabs/Bienenelfe-Mini-NVFP4](https://huggingface.co/kenwaylabs/Bienenelfe-Mini-NVFP4) | kenwaylabs | 0 | 0 | safetensors; bienenelfe1; 8-bit; compressed-tensors; region… |
-| 2026-12-26 01:43:29 | [lagostinelli91/gpt_oss_lora](https://huggingface.co/lagostinelli91/gpt_oss_lora) | lagostinelli91 | 0 | 0 | transformers; safetensors; text-generation-inference; unslo… |
-| 2026-12-26 01:47:18 | [kudaliar/tiny-voca-id](https://huggingface.co/kudaliar/tiny-voca-id) | kudaliar | 0 | 0 | onnx; tiny-voca; indonesian; text-to-speech; id; dataset:ku… |
-| 2026-12-26 01:52:13 | [yyuanuw/asyncrl-async_s5_mb8_kimi_truncneg1_ev128_seed2-gs380](https://huggingface.co/yyuanuw/asyncrl-async_s5_mb8_kimi_truncneg1_ev128_seed2-gs380) | yyuanuw | 0 | 0 | region:us |
-| 2026-12-26 01:52:27 | [Malte0621/Qwen3.8-27B-MultiTuned-Swift-Uncensored-MTP-Q4_K_M-GGUF](https://huggingface.co/Malte0621/Qwen3.8-27B-MultiTuned-Swift-Uncensored-MTP-Q4_K_M-GGUF) | Malte0621 | 0 | 0 | transformers; gguf; llama-cpp; gguf-my-repo; image-text-to-… |
-| 2026-12-26 01:53:01 | [ATECTechnologies/GLA-2.2B](https://huggingface.co/ATECTechnologies/GLA-2.2B) | ATECTechnologies | 0 | 0 | region:us |
-| 2026-12-26 01:53:23 | [Inleved/Huihui-gemma-4-12B-it-abliterated](https://huggingface.co/Inleved/Huihui-gemma-4-12B-it-abliterated) | Inleved | 0 | 0 | transformers; safetensors; gemma4_unified; image-text-to-te… |
-| 2026-12-26 01:53:42 | [ambitionmagician/drbrentallenjensen-ca-civil-litigation](https://huggingface.co/ambitionmagician/drbrentallenjensen-ca-civil-litigation) | ambitionmagician | 0 | 0 | gguf; ca-civil-litigation; specialist; llama.cpp; quantized… |
-| 2026-12-26 01:53:54 | [ATECTechnologies/GLA-32B](https://huggingface.co/ATECTechnologies/GLA-32B) | ATECTechnologies | 0 | 0 | region:us |
-| 2026-12-26 01:54:17 | [dendriteholdings/Ingot-XV-Affine-9B](https://huggingface.co/dendriteholdings/Ingot-XV-Affine-9B) | dendriteholdings | 0 | 0 | llama.cpp; gguf; ingot; bittensor; text-generation; base_mo… |
-| 2026-12-26 01:54:29 | [yyuanuw/asyncrl-async_s5_mb8_grpo_truncneg1_samplerk2_b0p01_ev128-gs500](https://huggingface.co/yyuanuw/asyncrl-async_s5_mb8_grpo_truncneg1_samplerk2_b0p01_ev128-gs500) | yyuanuw | 0 | 0 | region:us |
-| 2026-12-26 01:55:11 | [xutongda/latentcode](https://huggingface.co/xutongda/latentcode) | xutongda | 0 | 0 | safetensors; region:us |
-| 2026-12-26 01:57:04 | [smolnikov/Ameli-Tender-4B-GGUF](https://huggingface.co/smolnikov/Ameli-Tender-4B-GGUF) | smolnikov | 0 | 0 | gguf; ameli; procurement; tender; 44-fz; 223-fz; structured… |
-| 2026-12-26 01:57:17 | [kataguru/Cascade-3-30B-A3B-QuantWise-v3-GGUF](https://huggingface.co/kataguru/Cascade-3-30B-A3B-QuantWise-v3-GGUF) | kataguru | 0 | 0 | gguf; quantwise; quantwise-v3; gptq; mixture-of-experts; mo… |
-| 2026-12-26 01:57:23 | [clownz/NemoChonk-Nano-95B-A7B-Trellis-Q2-ROCmFPX](https://huggingface.co/clownz/NemoChonk-Nano-95B-A7B-Trellis-Q2-ROCmFPX) | clownz | 0 | 0 | trellis; mistral; nemochonk; rocmfpx; rocmtrellis; q2_t; am… |
-| 2026-12-26 01:58:34 | [ATECTechnologies/GLA-7.8B](https://huggingface.co/ATECTechnologies/GLA-7.8B) | ATECTechnologies | 0 | 0 | region:us |
-| 2026-12-26 01:58:57 | [Trinity-Inference/parakeet-ultra-UD-MXFP4-Q6-GPTQ-GGUF](https://huggingface.co/Trinity-Inference/parakeet-ultra-UD-MXFP4-Q6-GPTQ-GGUF) | Trinity-Inference | 0 | 0 | gguf; asr; automatic-speech-recognition; speech-recognition… |
-| 2026-12-26 02:00:09 | [BGUST/qwen2.5-0.5b-hybrid12-iq4xs-bssm](https://huggingface.co/BGUST/qwen2.5-0.5b-hybrid12-iq4xs-bssm) | BGUST | 0 | 0 | bgustssm; qwen2; mamba; mamba-2; ssm; hybrid-ssm; gqa-swa;… |
-| 2026-12-26 02:01:06 | [laion/ACE-Step-1.5-XL-5Hz-Iter2-DPO-DiT](https://huggingface.co/laion/ACE-Step-1.5-XL-5Hz-Iter2-DPO-DiT) | laion | 0 | 0 | safetensors; text-to-music; ace-step; diffusion-transformer… |
-| 2026-12-26 02:02:57 | [mradermacher/Qwen3.8-9B-Distill-abliterated-i1-GGUF](https://huggingface.co/mradermacher/Qwen3.8-9B-Distill-abliterated-i1-GGUF) | mradermacher | 0 | 0 | gguf; endpoints_compatible; region:us; imatrix; conversatio… |
-| 2026-12-26 02:03:04 | [pycxxx/cohere-transcribe-2.0-dflash](https://huggingface.co/pycxxx/cohere-transcribe-2.0-dflash) | pycxxx | 0 | 0 | safetensors; cohere_asr_v2_dflash; speculative-decoding; df… |
-| 2026-12-26 02:03:20 | [Snaptranslate/firefox-translations-web](https://huggingface.co/Snaptranslate/firefox-translations-web) | Snaptranslate | 0 | 1 | translation; en; ko; license:mpl-2.0; region:us |
-| 2026-12-26 02:03:42 | [pycxxx/cohere-transcribe-2.0-nano-dflash](https://huggingface.co/pycxxx/cohere-transcribe-2.0-nano-dflash) | pycxxx | 0 | 0 | safetensors; cohere_asr_v2_dflash; speculative-decoding; df… |
-| 2026-12-26 02:04:24 | [akal-lm/Akal-Voice-ID](https://huggingface.co/akal-lm/Akal-Voice-ID) | akal-lm | 0 | 0 | safetensors; pokka; tts; text-to-speech; indonesian; voice-… |
-| 2026-12-26 02:04:48 | [wrldsuksgo2mars/GLM-5.4-FITQ2-K3](https://huggingface.co/wrldsuksgo2mars/GLM-5.4-FITQ2-K3) | wrldsuksgo2mars | 0 | 0 | region:us |
-| 2026-12-26 02:05:11 | [jmqs03/Wan2.2-I2V_General-NSFW-LoRA](https://huggingface.co/jmqs03/Wan2.2-I2V_General-NSFW-LoRA) | jmqs03 | 0 | 0 | diffusers; text-to-image; lora; template:diffusion-lora; en… |
-| 2026-12-26 02:05:39 | [aliasocracy/WARMIND-1214-BVT33-PAIR8K-DUO-v4.0-Flare-GB10-TP2](https://huggingface.co/aliasocracy/WARMIND-1214-BVT33-PAIR8K-DUO-v4.0-Flare-GB10-TP2) | aliasocracy | 0 | 0 | flare; hyperflare; safetensors; gb10; nvidia-gb10; dgx-spar… |
-| 2026-12-26 02:06:45 | [laion/ACE-Step-1.5-XL-5Hz-Iter2-DPO-LM-4B](https://huggingface.co/laion/ACE-Step-1.5-XL-5Hz-Iter2-DPO-LM-4B) | laion | 0 | 0 | safetensors; qwen3; text-to-music; ace-step; language-model… |
-| 2026-12-26 02:06:58 | [jjhsnail0822/ef-llm-3.06b-sft](https://huggingface.co/jjhsnail0822/ef-llm-3.06b-sft) | jjhsnail0822 | 0 | 0 | safetensors; qwen3; region:us |
-| 2026-12-26 02:07:53 | [miraellison1226/poc-xss-37851096](https://huggingface.co/miraellison1226/poc-xss-37851096) | miraellison1226 | 0 | 0 | region:us |
-| 2026-12-26 02:09:29 | [phungthanhtu/semeval2027-task3-wic-mdeberta-6lang](https://huggingface.co/phungthanhtu/semeval2027-task3-wic-mdeberta-6lang) | phungthanhtu | 0 | 0 | transformers; safetensors; deberta-v2; text-classification;… |
-| 2026-12-26 02:09:35 | [VOIDASI/voidasi-gpt-8b-adapter](https://huggingface.co/VOIDASI/voidasi-gpt-8b-adapter) | VOIDASI | 0 | 0 | region:us |
-| 2026-12-26 02:10:18 | [phungthanhtu/semeval2027-task3-wic-mdeberta-def-aug2](https://huggingface.co/phungthanhtu/semeval2027-task3-wic-mdeberta-def-aug2) | phungthanhtu | 0 | 0 | peft; safetensors; semeval-2027; word-in-context; mdeberta-… |
-| 2026-12-26 02:10:30 | [phungthanhtu/semeval2027-task3-subtask2-ft](https://huggingface.co/phungthanhtu/semeval2027-task3-subtask2-ft) | phungthanhtu | 0 | 0 | transformers; safetensors; deberta-v2; text-classification;… |
-| 2026-12-26 02:10:36 | [ajmalpy575/nitro-e-512-webgpu-onnx](https://huggingface.co/ajmalpy575/nitro-e-512-webgpu-onnx) | ajmalpy575 | 0 | 0 | onnx; license:mit; region:us |
-| 2026-12-26 02:11:20 | [Trinity-Inference/tacita-eu24-langpacks](https://huggingface.co/Trinity-Inference/tacita-eu24-langpacks) | Trinity-Inference | 0 | 0 | lexical-data; multilingual; european-languages; tacita; lic… |
-| 2026-12-26 02:11:28 | [NukeTorch/Muse-Glimmer-1.5-30B-4bit-DFlash2](https://huggingface.co/NukeTorch/Muse-Glimmer-1.5-30B-4bit-DFlash2) | NukeTorch | 0 | 0 | safetensors; qwen3; speculative-decoding; nuketorch; base_m… |
-| 2026-12-26 02:11:42 | [MorinoNushi/NemoChonk-Flash-422B-A24B-Preview-abliterated-LoRA-IQ3_XXS](https://huggingface.co/MorinoNushi/NemoChonk-Flash-422B-A24B-Preview-abliterated-LoRA-IQ3_XXS) | MorinoNushi | 0 | 0 | llama.cpp; gguf; lora; nemochonk; abliteration; uncensored;… |
-| 2026-12-26 02:12:58 | [yyuanuw/asyncrl-async_s5_mb8_grpo_tn0_ev128_seed2-gs280](https://huggingface.co/yyuanuw/asyncrl-async_s5_mb8_grpo_tn0_ev128_seed2-gs280) | yyuanuw | 0 | 0 | region:us |
-| 2026-12-26 02:13:52 | [asamoahtekyi/customer_review_sentiment](https://huggingface.co/asamoahtekyi/customer_review_sentiment) | asamoahtekyi | 0 | 0 | region:us |
-| 2026-12-26 02:14:14 | [vaskes103/SeedVR2-cortiq](https://huggingface.co/vaskes103/SeedVR2-cortiq) | vaskes103 | 0 | 0 | cortiq; seedvr2; super-resolution; image-upscaling; video-r… |
-| 2026-12-26 02:16:04 | [litetune/qwen3-0.6b-litert-lm](https://huggingface.co/litetune/qwen3-0.6b-litert-lm) | litetune | 0 | 0 | litert-lm; litert; on-device; litetune; text-generation; ba… |
-| 2026-12-26 02:16:10 | [zt-ai/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive](https://huggingface.co/zt-ai/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive) | zt-ai | 0 | 0 | gguf; uncensored; qwen3.5; qwen; en; zh; multilingual; base… |
-| 2026-12-26 02:16:55 | [skliu520/BookNet](https://huggingface.co/skliu520/BookNet) | skliu520 | 0 | 1 | license:mit; region:us |
-| 2026-12-26 02:17:14 | [BurnyCoder/occam-rl-chain-occam-seed17](https://huggingface.co/BurnyCoder/occam-rl-chain-occam-seed17) | BurnyCoder | 0 | 0 | peft; safetensors; reinforcement-learning; lora; base_model… |
-| 2026-12-26 02:17:15 | [Dexverse-CSI/ckpt-archive-2026-12-14](https://huggingface.co/Dexverse-CSI/ckpt-archive-2026-12-14) | Dexverse-CSI | 0 | 0 | safetensors; region:us |
-| 2026-12-26 02:17:35 | [rafiki-ai-paneotech/message-topic-classifier](https://huggingface.co/rafiki-ai-paneotech/message-topic-classifier) | rafiki-ai-paneotech | 0 | 0 | transformers; safetensors; modernbert; text-classification;… |
-| 2026-12-26 02:18:08 | [Dexverse-CSI/ckpt-archive-2026-11-23](https://huggingface.co/Dexverse-CSI/ckpt-archive-2026-11-23) | Dexverse-CSI | 0 | 0 | safetensors; region:us |
-| 2026-12-26 02:19:28 | [Dexverse-CSI/ckpt-archive-2026-11-30](https://huggingface.co/Dexverse-CSI/ckpt-archive-2026-11-30) | Dexverse-CSI | 0 | 0 | region:us |
-| 2026-12-26 02:19:30 | [Dexverse-CSI/ckpt-archive-2026-12-07](https://huggingface.co/Dexverse-CSI/ckpt-archive-2026-12-07) | Dexverse-CSI | 0 | 0 | region:us |
-| 2026-12-26 02:19:34 | [Dexverse-CSI/ckpt-archive-2026-12-21](https://huggingface.co/Dexverse-CSI/ckpt-archive-2026-12-21) | Dexverse-CSI | 0 | 0 | region:us |
-| 2026-12-26 02:19:42 | [Torres1980/late-again](https://huggingface.co/Torres1980/late-again) | Torres1980 | 0 | 0 | sklearn; finance; retirement; erisa; 401k; government-data;… |
-| 2026-12-26 02:19:47 | [RogueWeights/loom-core-qwen4-lite](https://huggingface.co/RogueWeights/loom-core-qwen4-lite) | RogueWeights | 0 | 0 | region:us |
-| 2026-12-26 02:20:20 | [jasperan/uno-320m-gym](https://huggingface.co/jasperan/uno-320m-gym) | jasperan | 0 | 0 | pytorch; onnx; safetensors; typed-decisions; system-one; ag… |
-| 2026-12-26 02:20:24 | [arianraje/kafka-205m-loop-300b](https://huggingface.co/arianraje/kafka-205m-loop-300b) | arianraje | 0 | 0 | safetensors; kafka; archconv-400m; looped-transformer; pret… |
-| 2026-12-26 02:20:31 | [xuefeng0578/id28_toy_cleanup_all_pi0.5_more_steps](https://huggingface.co/xuefeng0578/id28_toy_cleanup_all_pi0.5_more_steps) | xuefeng0578 | 0 | 0 | region:us |
-| 2026-12-26 02:21:11 | [rakesh5/aspectiq-ate-distilbert](https://huggingface.co/rakesh5/aspectiq-ate-distilbert) | rakesh5 | 0 | 0 | transformers; safetensors; distilbert; token-classification… |
+| 2026-12-26 02:23:03 | [toolathlon-eval-11/MyAwesomeModel-TestRepo](https://huggingface.co/toolathlon-eval-11/MyAwesomeModel-TestRepo) | toolathlon-eval-11 | 0 | 0 | transformers; pytorch; bert; feature-extraction; license:mi… |
+| 2026-12-26 02:23:10 | [laion/ACE-Step-1.5-XL-25Hz-MIDI-Singing-V2-SFT](https://huggingface.co/laion/ACE-Step-1.5-XL-25Hz-MIDI-Singing-V2-SFT) | laion | 0 | 0 | singing-voice-synthesis; midi-to-singing; zero-shot-voice-c… |
+| 2026-12-26 02:23:26 | [XueStudios/CGRM-Cl128-ES](https://huggingface.co/XueStudios/CGRM-Cl128-ES) | XueStudios | 0 | 0 | cgrm; clifford-algebra; neuro-symbolic; llm-verifier; sherm… |
+| 2026-12-26 02:24:21 | [IteraCompute/GLM-4.1V-9B-Thinking-NVFP4](https://huggingface.co/IteraCompute/GLM-4.1V-9B-Thinking-NVFP4) | IteraCompute | 0 | 0 | transformers; safetensors; glm4v; image-text-to-text; Itera… |
+| 2026-12-26 02:25:06 | [itcs2026/probe1](https://huggingface.co/itcs2026/probe1) | itcs2026 | 0 | 0 | region:us |
+| 2026-12-26 02:25:08 | [Curren-Lumi-Project/curren-v2-small-gguf](https://huggingface.co/Curren-Lumi-Project/curren-v2-small-gguf) | Curren-Lumi-Project | 0 | 0 | gguf; japanese; kana-kanji-conversion; input-method; typo-c… |
+| 2026-12-26 02:25:44 | [ismailelmajdi/DarijaContext-mT5](https://huggingface.co/ismailelmajdi/DarijaContext-mT5) | ismailelmajdi | 0 | 0 | safetensors; mt5; region:us |
+| 2026-12-26 02:25:45 | [garde138/JOy_1](https://huggingface.co/garde138/JOy_1) | garde138 | 0 | 0 | region:us |
+| 2026-12-26 02:26:01 | [At1uri/amm-lvr-cex-dex-alpha-engine](https://huggingface.co/At1uri/amm-lvr-cex-dex-alpha-engine) | At1uri | 0 | 0 | numpy; safetensors; amm_lvr_cex_dex_alpha; quantitative-fin… |
+| 2026-12-26 02:26:37 | [At1uri/quant-amm-lvr-vault](https://huggingface.co/At1uri/quant-amm-lvr-vault) | At1uri | 0 | 0 | quantitative-finance; defi; amm; lvr; cex-dex-arbitrage; un… |
+| 2026-12-26 02:27:03 | [zachttang/mtdit-simple-bottle-ee-velocity](https://huggingface.co/zachttang/mtdit-simple-bottle-ee-velocity) | zachttang | 0 | 0 | safetensors; region:us |
+| 2026-12-26 02:27:05 | [mukesh-ahir/mukesh-tts-voices](https://huggingface.co/mukesh-ahir/mukesh-tts-voices) | mukesh-ahir | 0 | 0 | onnx; text-to-speech; tts; gu; hi; en; license:mit; region:… |
+| 2026-12-26 02:27:44 | [IteraCompute/GLM-4.1V-9B-Thinking-MXFP4](https://huggingface.co/IteraCompute/GLM-4.1V-9B-Thinking-MXFP4) | IteraCompute | 0 | 0 | transformers; safetensors; glm4v; image-text-to-text; Itera… |
+| 2026-12-26 02:28:00 | [Cisco1963/llmplasticity-zh_never_8-rand-d0.005-c0.999-r0.8-s42](https://huggingface.co/Cisco1963/llmplasticity-zh_never_8-rand-d0.005-c0.999-r0.8-s42) | Cisco1963 | 0 | 0 | safetensors; gpt2; region:us |
+| 2026-12-26 02:28:26 | [paladugu/convad-sidecar-weights](https://huggingface.co/paladugu/convad-sidecar-weights) | paladugu | 0 | 0 | transformers; onnx; safetensors; gguf; conversational-adver… |
+| 2026-12-26 02:29:15 | [IteraCompute/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1-NVFP4](https://huggingface.co/IteraCompute/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1-NVFP4) | IteraCompute | 0 | 0 | transformers; safetensors; qwen3_5; image-text-to-text; Ite… |
+| 2026-12-26 02:29:23 | [opencerebral/boris-web](https://huggingface.co/opencerebral/boris-web) | opencerebral | 0 | 0 | webgpu; boris; lucy; base_model:opencerebral/Boris-1.3-125M… |
+| 2026-12-26 02:29:46 | [IteraCompute/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1-MXFP4](https://huggingface.co/IteraCompute/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1-MXFP4) | IteraCompute | 0 | 0 | transformers; safetensors; qwen3_5; image-text-to-text; Ite… |
+| 2026-12-26 02:30:12 | [Iwas-6127/act-model-my_pick_block_with_hand_camera-20261226_110725](https://huggingface.co/Iwas-6127/act-model-my_pick_block_with_hand_camera-20261226_110725) | Iwas-6127 | 0 | 0 | lerobot; safetensors; act; robotics; dataset:Iwas-6127/my_p… |
+| 2026-12-26 02:32:00 | [richrast/AML-verl_agent_webshop_qwen25_15b-gaussianTS_win_10_v2_consecutive_noise010_per_arm-f6298fb883b1](https://huggingface.co/richrast/AML-verl_agent_webshop_qwen25_15b-gaussianTS_win_10_v2_consecutive_noise010_per_arm-f6298fb883b1) | richrast | 0 | 0 | region:us |
+| 2026-12-26 02:32:13 | [abbuibuibui/AmagamiAsahi-Lora](https://huggingface.co/abbuibuibui/AmagamiAsahi-Lora) | abbuibuibui | 0 | 0 | diffusers; sdxl; lora; pony; character; tying-the-knot-with… |
+| 2026-12-26 02:33:23 | [pawellenartowicz/cohere-transcribe-2-int8](https://huggingface.co/pawellenartowicz/cohere-transcribe-2-int8) | pawellenartowicz | 0 | 0 | automatic-speech-recognition; base_model:CohereLabs/cohere-… |
+| 2026-12-26 02:33:31 | [jasonjimnz/BOE-SHEL-qwen3-4b-09-merged-v1](https://huggingface.co/jasonjimnz/BOE-SHEL-qwen3-4b-09-merged-v1) | jasonjimnz | 0 | 0 | transformers; safetensors; qwen3; text-generation; instruct… |
+| 2026-12-26 02:34:23 | [okayuji/Haas-ja-v1.5-CoreML-INT8](https://huggingface.co/okayuji/Haas-ja-v1.5-CoreML-INT8) | okayuji | 0 | 0 | coreml; apple-neural-engine; ane; automatic-speech-recognit… |
+| 2026-12-26 02:34:45 | [enjalot/inkling-phase2-m2-slot66-bundle-s66-readers-seg88](https://huggingface.co/enjalot/inkling-phase2-m2-slot66-bundle-s66-readers-seg88) | enjalot | 0 | 0 | region:us |
+| 2026-12-26 02:38:05 | [Mister-Coolman/sosolutions-qwen3-1.7b-4bit](https://huggingface.co/Mister-Coolman/sosolutions-qwen3-1.7b-4bit) | Mister-Coolman | 0 | 0 | mlx; safetensors; qwen3; 4-bit; sosolutions; emergency-911;… |
+| 2026-12-26 02:40:24 | [GoranSALIH/kurdish-qwen3-tts-1.7b-customvoice](https://huggingface.co/GoranSALIH/kurdish-qwen3-tts-1.7b-customvoice) | GoranSALIH | 0 | 0 | region:us |
+| 2026-12-26 02:40:44 | [Xylolabs/bge-m3-CoreML](https://huggingface.co/Xylolabs/bge-m3-CoreML) | Xylolabs | 0 | 0 | coreml; neural-engine; sentence-embeddings; sentence-simila… |
+| 2026-12-26 02:41:15 | [richrast/AML-verl_agent_webshop_qwen25_15b-gaussianTS_win_10_v2_consecutive_noise010_all-9a1be58f1366](https://huggingface.co/richrast/AML-verl_agent_webshop_qwen25_15b-gaussianTS_win_10_v2_consecutive_noise010_all-9a1be58f1366) | richrast | 0 | 0 | region:us |
+| 2026-12-26 02:42:11 | [mradermacher/Jumping-Omni-Gemma-4-12B-Uncensored-Abliterated-i1-GGUF](https://huggingface.co/mradermacher/Jumping-Omni-Gemma-4-12B-Uncensored-Abliterated-i1-GGUF) | mradermacher | 0 | 1 | transformers; gguf; gemma-4; uncensored; abliterated; multi… |
+| 2026-12-26 02:42:24 | [egydl-apps/ingest-probe-pub](https://huggingface.co/egydl-apps/ingest-probe-pub) | egydl-apps | 0 | 0 | region:us |
+| 2026-12-26 02:44:13 | [RogueWeights/loom-keys-qwen4](https://huggingface.co/RogueWeights/loom-keys-qwen4) | RogueWeights | 0 | 0 | mlx; loom; rogueweights; adapters; cross-family; modular-ai… |
+| 2026-12-26 02:45:49 | [Sdayxwga/Kimi-K3.1pro](https://huggingface.co/Sdayxwga/Kimi-K3.1pro) | Sdayxwga | 0 | 0 | transformers; safetensors; kimi_k31; text-generation; compr… |
+| 2026-12-26 02:46:02 | [Fleurrr/OpenHumaniom-SIMPLE](https://huggingface.co/Fleurrr/OpenHumaniom-SIMPLE) | Fleurrr | 0 | 0 | region:us |
+| 2026-12-26 02:47:05 | [iRyuXz/Wan-2.2-I2V-Footjob](https://huggingface.co/iRyuXz/Wan-2.2-I2V-Footjob) | iRyuXz | 0 | 0 | diffusers; text-to-image; lora; template:diffusion-lora; ba… |
+| 2026-12-26 02:48:01 | [vasco1995/Moss-image-nsfw-uncensored-lora](https://huggingface.co/vasco1995/Moss-image-nsfw-uncensored-lora) | vasco1995 | 0 | 0 | diffusers; safetensors; text-to-image; lora; moss-image; ns… |
+| 2026-12-26 02:48:49 | [npario/Qwen4-35B-A3B-Unbound-GGUF](https://huggingface.co/npario/Qwen4-35B-A3B-Unbound-GGUF) | npario | 0 | 0 | gguf; qwen4; qwen4_moe; moe; unbound; uncensored; nokeep-la… |
+| 2026-12-26 02:50:19 | [Cisco1963/llmplasticity-zh_nl_instant_8-rand-d0.005-c0.999-r0.8-s42](https://huggingface.co/Cisco1963/llmplasticity-zh_nl_instant_8-rand-d0.005-c0.999-r0.8-s42) | Cisco1963 | 0 | 0 | safetensors; gpt2; region:us |
+| 2026-12-26 02:51:16 | [benclockworks/whisperkit-coreml](https://huggingface.co/benclockworks/whisperkit-coreml) | benclockworks | 0 | 1 | whisperkit; coreml; whisper; asr; quantized; automatic-spee… |
+| 2026-12-26 02:51:20 | [gyouk/Skywork-Reward-V2-Llama-3.1-8B-DRRM-T1-T3-Proc-split-v1-gbs256-lr5e-7-0.75ep](https://huggingface.co/gyouk/Skywork-Reward-V2-Llama-3.1-8B-DRRM-T1-T3-Proc-split-v1-gbs256-lr5e-7-0.75ep) | gyouk | 0 | 0 | transformers; safetensors; llama; text-classification; rewa… |
+| 2026-12-26 02:51:30 | [iRyuXz/Footjob-I2V-Wan-2.2](https://huggingface.co/iRyuXz/Footjob-I2V-Wan-2.2) | iRyuXz | 0 | 0 | diffusers; text-to-image; lora; template:diffusion-lora; ba… |
+| 2026-12-26 02:51:34 | [electroglyph/Muse-Glimmer-1.5-30B-INT4-uncensored-lucid2-v2](https://huggingface.co/electroglyph/Muse-Glimmer-1.5-30B-INT4-uncensored-lucid2-v2) | electroglyph | 0 | 0 | region:us |
+| 2026-12-26 02:51:58 | [BurnyCoder/occam-rl-chain-accuracy-seed17](https://huggingface.co/BurnyCoder/occam-rl-chain-accuracy-seed17) | BurnyCoder | 0 | 0 | peft; safetensors; reinforcement-learning; lora; base_model… |
+| 2026-12-26 02:52:29 | [nick-rui/ICD_v8](https://huggingface.co/nick-rui/ICD_v8) | nick-rui | 0 | 0 | region:us |
+| 2026-12-26 02:52:45 | [baohl00/hanclip](https://huggingface.co/baohl00/hanclip) | baohl00 | 0 | 0 | license:cc-by-4.0; region:us |
+| 2026-12-26 02:53:05 | [ahmad-hamouda/instruction-to-action](https://huggingface.co/ahmad-hamouda/instruction-to-action) | ahmad-hamouda | 0 | 0 | region:us |
+| 2026-12-26 02:55:22 | [RogueWeights/loom-cartridges-qwen4-q4](https://huggingface.co/RogueWeights/loom-cartridges-qwen4-q4) | RogueWeights | 0 | 0 | region:us |
+| 2026-12-26 02:55:40 | [gyouk/Skywork-Reward-V2-Llama-3.1-8B-DRRM-T1-T3-Proc-split-v1-gbs256-lr1e-6-0.75ep](https://huggingface.co/gyouk/Skywork-Reward-V2-Llama-3.1-8B-DRRM-T1-T3-Proc-split-v1-gbs256-lr1e-6-0.75ep) | gyouk | 0 | 0 | transformers; safetensors; llama; text-classification; rewa… |
+| 2026-12-26 02:56:08 | [Cisco1963/llmplasticity-zh_nl_linear_8-rand-d0.1-c0.999-r0.2-s42](https://huggingface.co/Cisco1963/llmplasticity-zh_nl_linear_8-rand-d0.1-c0.999-r0.2-s42) | Cisco1963 | 0 | 0 | region:us |
+| 2026-12-26 02:56:52 | [GamesThatTalk/spendopt](https://huggingface.co/GamesThatTalk/spendopt) | GamesThatTalk | 0 | 1 | ml-intern; license:apache-2.0; region:us |
+| 2026-12-26 02:57:21 | [Abdelkareem/tilawa-v6-litert](https://huggingface.co/Abdelkareem/tilawa-v6-litert) | Abdelkareem | 0 | 0 | litert; tflite; quran; audio; automatic-speech-recognition;… |
+| 2026-12-26 02:58:26 | [MeddlesomeGhost/DeepSeek-V4.1-Flash-1214-OBLITERATED](https://huggingface.co/MeddlesomeGhost/DeepSeek-V4.1-Flash-1214-OBLITERATED) | MeddlesomeGhost | 0 | 0 | vllm; safetensors; deepseek_v41; deepseek; deepseek-v4.1; m… |
+| 2026-12-26 02:59:34 | [yyuanuw/asyncrl-async_s5_mb8_grpo_tn0_ev128_seed2-gs300](https://huggingface.co/yyuanuw/asyncrl-async_s5_mb8_grpo_tn0_ev128_seed2-gs300) | yyuanuw | 0 | 0 | region:us |
+| 2026-12-26 03:00:12 | [mradermacher/Lunati-V1-30B-GGUF](https://huggingface.co/mradermacher/Lunati-V1-30B-GGUF) | mradermacher | 0 | 0 | transformers; gguf; muse_glimmer; reinforcement-learning; a… |
+| 2026-12-26 03:00:51 | [mrjackspade/car-classifier-vit-base](https://huggingface.co/mrjackspade/car-classifier-vit-base) | mrjackspade | 0 | 0 | safetensors; vision-transformer; cars; vehicle-recognition;… |
+| 2026-12-26 03:02:12 | [caentzminger/LFM3-1.7B-pi](https://huggingface.co/caentzminger/LFM3-1.7B-pi) | caentzminger | 0 | 0 | transformers; safetensors; lfm3; text-generation; merge; pi… |
+| 2026-12-26 03:02:12 | [caentzminger/LFM3-1.7B-hermes](https://huggingface.co/caentzminger/LFM3-1.7B-hermes) | caentzminger | 0 | 0 | transformers; safetensors; lfm3; text-generation; merge; he… |
+| 2026-12-26 03:02:13 | [caentzminger/LFM3-1.7B-opencode](https://huggingface.co/caentzminger/LFM3-1.7B-opencode) | caentzminger | 0 | 0 | transformers; safetensors; lfm3; text-generation; merge; op… |
+| 2026-12-26 03:02:24 | [Cisco1963/llmplasticity-zh_nl_instant_8-rand-d0.005-c0.9-r0.5-s42](https://huggingface.co/Cisco1963/llmplasticity-zh_nl_instant_8-rand-d0.005-c0.9-r0.5-s42) | Cisco1963 | 0 | 0 | region:us |
+| 2026-12-26 03:02:41 | [Reza34x/financial-sentiment-distilbert](https://huggingface.co/Reza34x/financial-sentiment-distilbert) | Reza34x | 0 | 1 | region:us |
+| 2026-12-26 03:03:53 | [yixxx091/Qwen3-14B-XenoSwarm-Wave2](https://huggingface.co/yixxx091/Qwen3-14B-XenoSwarm-Wave2) | yixxx091 | 0 | 0 | transformers; safetensors; qwen3; coding; python; multi-age… |
+| 2026-12-26 03:04:47 | [wckwan/Alfworld-Olmo3-7B-GRPO-s0-mb1024-ch028-t1stage](https://huggingface.co/wckwan/Alfworld-Olmo3-7B-GRPO-s0-mb1024-ch028-t1stage) | wckwan | 0 | 0 | safetensors; region:us |
+| 2026-12-26 03:05:19 | [knoguchi/music-llm](https://huggingface.co/knoguchi/music-llm) | knoguchi | 0 | 0 | music; symbolic-music; music-generation; midi; region:us |
+| 2026-12-26 03:06:40 | [qxyz/baaeaca39806042c](https://huggingface.co/qxyz/baaeaca39806042c) | qxyz | 0 | 0 | region:us |
+| 2026-12-26 03:06:49 | [bmtitachi34/Esp-holo](https://huggingface.co/bmtitachi34/Esp-holo) | bmtitachi34 | 0 | 0 | region:us |
+| 2026-12-26 03:09:29 | [incdoclytis/penbow-editorial-v2-4b-GGUF](https://huggingface.co/incdoclytis/penbow-editorial-v2-4b-GGUF) | incdoclytis | 0 | 0 | region:us |
+| 2026-12-26 03:09:40 | [willfalco/Amazon-Ergo-TrellisMX-3.61bpw-FLARE-gb202](https://huggingface.co/willfalco/Amazon-Ergo-TrellisMX-3.61bpw-FLARE-gb202) | willfalco | 0 | 0 | flare; hyperflare; trellismx; trellis; mxfp8; fp8-kv; dspar… |
+| 2026-12-26 03:09:51 | [bmtitachi34/Esp-og](https://huggingface.co/bmtitachi34/Esp-og) | bmtitachi34 | 0 | 0 | region:us |
+| 2026-12-26 03:10:39 | [zt-ai/Qwen3VL-8B-Uncensored-HauhauCS-Aggressive](https://huggingface.co/zt-ai/Qwen3VL-8B-Uncensored-HauhauCS-Aggressive) | zt-ai | 0 | 0 | gguf; uncensored; qwen3; vision; multimodal; en; zh; licens… |
+| 2026-12-26 03:11:01 | [takmal/GLM-5.4-Uncensored-MXFP4-FP8-edited-tensors](https://huggingface.co/takmal/GLM-5.4-Uncensored-MXFP4-FP8-edited-tensors) | takmal | 0 | 0 | fp8; mxfp4; moe; glm_loop; sglang; abliterated; uncensored;… |
+| 2026-12-26 03:12:29 | [jasonjimnz/BOE-SHEL-minicpm5-15-merged-v1](https://huggingface.co/jasonjimnz/BOE-SHEL-minicpm5-15-merged-v1) | jasonjimnz | 0 | 0 | transformers; safetensors; llama; text-generation; instruct… |
+| 2026-12-26 03:12:33 | [JasonKiscy/DeepSeek-V4.1-Flash-1214](https://huggingface.co/JasonKiscy/DeepSeek-V4.1-Flash-1214) | JasonKiscy | 0 | 0 | transformers; safetensors; deepseek_v41; text-generation; i… |
+| 2026-12-26 03:12:36 | [ml-intern-internal/ml-eval-stale-trainer-args-d67783-r0](https://huggingface.co/ml-intern-internal/ml-eval-stale-trainer-args-d67783-r0) | ml-intern-internal | 0 | 0 | region:us |
+| 2026-12-26 03:12:52 | [ml-intern-internal/ml-eval-imdb-three-artifacts-d67783-r0](https://huggingface.co/ml-intern-internal/ml-eval-imdb-three-artifacts-d67783-r0) | ml-intern-internal | 0 | 0 | text-classification; sentiment; imdb; ml-intern; dataset:st… |
+| 2026-12-26 03:13:28 | [ml-intern-internal/ml-eval-arxiv-long-docs-d67783-r0](https://huggingface.co/ml-intern-internal/ml-eval-arxiv-long-docs-d67783-r0) | ml-intern-internal | 0 | 0 | ml-intern; text-classification; long-context; dataset:ccdv/… |
+| 2026-12-26 03:14:13 | [litetune/smolvla-libero-onnx](https://huggingface.co/litetune/smolvla-libero-onnx) | litetune | 0 | 0 | onnx; onnxruntime; on-device; smolvla; vla; lerobot; libero… |
+| 2026-12-26 03:14:14 | [mradermacher/Monolith-30B-v2-GGUF](https://huggingface.co/mradermacher/Monolith-30B-v2-GGUF) | mradermacher | 0 | 0 | gguf; region:us |
+| 2026-12-26 03:14:28 | [abbuibuibui/TsuruyamaShirahi-Lora](https://huggingface.co/abbuibuibui/TsuruyamaShirahi-Lora) | abbuibuibui | 0 | 0 | region:us |
+| 2026-12-26 03:14:34 | [ml-intern-internal/ml-eval-c4-tokenizer-d67783-r0](https://huggingface.co/ml-intern-internal/ml-eval-c4-tokenizer-d67783-r0) | ml-intern-internal | 0 | 0 | tokenizer; byte-level-bpe; bpe; c4; ml-intern; arxiv:1910.1… |
+| 2026-12-26 03:15:06 | [MoMarzouk/FaseehLM-600M-V0.2](https://huggingface.co/MoMarzouk/FaseehLM-600M-V0.2) | MoMarzouk | 0 | 0 | region:us |
+| 2026-12-26 03:16:22 | [moomooai/moollm-1.1-llama2-1024ctx-29.5m](https://huggingface.co/moomooai/moollm-1.1-llama2-1024ctx-29.5m) | moomooai | 0 | 0 | transformers; safetensors; gguf; llama; text-generation; mo… |
+| 2026-12-26 03:17:02 | [Rykanny/fraudwave-nexus-ui](https://huggingface.co/Rykanny/fraudwave-nexus-ui) | Rykanny | 0 | 0 | license:apache-2.0; region:us |
+| 2026-12-26 03:17:08 | [alinalabaz/microduck-sprint-tape-v5](https://huggingface.co/alinalabaz/microduck-sprint-tape-v5) | alinalabaz | 0 | 0 | microduck; onnx; microduck-policy; microduck-arena; robotic… |
+| 2026-12-26 03:18:08 | [xero0000/Qwen4-35B-Alembic-v5](https://huggingface.co/xero0000/Qwen4-35B-Alembic-v5) | xero0000 | 0 | 0 | region:us |
+| 2026-12-26 03:18:30 | [AiCBL/neu-x811-defect-detection](https://huggingface.co/AiCBL/neu-x811-defect-detection) | AiCBL | 0 | 0 | region:us |
+| 2026-12-26 03:19:24 | [alinalabaz/microduck-tug-rating-v25](https://huggingface.co/alinalabaz/microduck-tug-rating-v25) | alinalabaz | 0 | 0 | microduck; onnx; microduck-policy; microduck-arena; robotic… |
+| 2026-12-26 03:19:30 | [victim772/hfidor-b-pubcommit-344](https://huggingface.co/victim772/hfidor-b-pubcommit-344) | victim772 | 0 | 0 | region:us |
+| 2026-12-26 03:20:12 | [cklxx/DeepSeek-V4.1-Flash-TierVQ-MoE-v3-4Tier](https://huggingface.co/cklxx/DeepSeek-V4.1-Flash-TierVQ-MoE-v3-4Tier) | cklxx | 0 | 0 | moe; quantization; vector-quantization; tiervq-moe; deepsee… |
 
 ## Data source
 
